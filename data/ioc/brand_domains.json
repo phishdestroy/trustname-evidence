@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -34,18 +34,6 @@
       "mineriacrypto.latino",
       "neocrypto.work"
     ],
-    "trust": [
-      "get-trustcard.app",
-      "premium-trust.app",
-      "premium-trust.icu",
-      "test-lux-trust-1.sbs",
-      "thetrustcard.site",
-      "trustcard.link",
-      "trustfee.icu",
-      "trustify.latino",
-      "trustlottery.cfd",
-      "trustprototype.tech"
-    ],
     "support": [
       "0support-resetverif.help",
       "bmosupportpage.help",
@@ -57,6 +45,18 @@
       "securesupport.help",
       "support-pro.site",
       "tdeasywebsupport.help"
+    ],
+    "trust": [
+      "get-trustcard.app",
+      "premium-trust.app",
+      "premium-trust.icu",
+      "test-lux-trust-1.sbs",
+      "thetrustcard.site",
+      "trustcard.link",
+      "trustfee.icu",
+      "trustify.latino",
+      "trustlottery.cfd",
+      "trustprototype.tech"
     ],
     "wallet": [
       "bifrostwalletapps.download",
@@ -76,11 +76,11 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
-    "swap": [
-      "blazesswap.icu",
-      "pumpswappss.fun",
-      "sunswap.fun",
-      "swap.latino"
+    "verify": [
+      "insta-verify-now.cyou",
+      "portal-verify.app",
+      "verify-find.sbs",
+      "verify-server.sbs"
     ],
     "vault": [
       "chainsvault.online",
@@ -88,11 +88,11 @@
       "kavault.xyz",
       "vaultlens.wiki"
     ],
-    "verify": [
-      "insta-verify-now.cyou",
-      "portal-verify.app",
-      "verify-find.sbs",
-      "verify-server.sbs"
+    "swap": [
+      "blazesswap.icu",
+      "pumpswappss.fun",
+      "sunswap.fun",
+      "swap.latino"
     ],
     "ledger": [
       "beast-ledger.online",
@@ -114,9 +114,9 @@
       "mintanchor.biz",
       "minter.latino"
     ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
+    "kraken": [
+      "kraken-signin-session.icu",
+      "kraken-verifizierung.online"
     ],
     "official": [
       "cricfy-official.app",
@@ -126,19 +126,19 @@
       "biitbridge.online",
       "bitbridges.online"
     ],
-    "kraken": [
-      "kraken-signin-session.icu",
-      "kraken-verifizierung.online"
+    "token": [
+      "token.latino",
+      "tokensex.online"
     ],
     "binance": [
       "binanceinfo.fun",
       "binanceinfo.site"
     ],
-    "solana": [
-      "instasolana.bond"
+    "ethereum": [
+      "ethereum.latino"
     ],
-    "claim": [
-      "claim-cgeb-ab.help"
+    "farm": [
+      "moneyfarm.latino"
     ]
   }
 }

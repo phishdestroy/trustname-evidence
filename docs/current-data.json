@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-28",
-  "domains_tracked": 3887,
+  "last_updated": "2026-11-29",
+  "domains_tracked": 3888,
   "ioc_classified": 4276,
   "ioc_high": 3293,
-  "estimated_annual_value": 16969.9,
+  "estimated_annual_value": 16983.9,
   "cumulative_domains_observed": 22344,
   "dataset_records": 19063,
   "scan_snapshot_records": 7641
