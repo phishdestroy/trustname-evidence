@@ -3969,7 +3969,7 @@
     {
       "date": "2026-09-19",
       "count": 28,
-      "revenue": 4.99,
+      "revenue": 250.72,
       "path": "data/new/2026/09/2026-09-19.txt"
     },
     {
@@ -4070,8 +4070,8 @@
     }
   ],
   "total_new_all_time": 22344,
-  "total_domains": 3888,
-  "new_since_last_fetch": 1,
+  "total_domains": 3887,
+  "new_since_last_fetch": 0,
   "fetch_log": [
     {
       "date": "2026-11-01",
@@ -4144,30 +4144,30 @@
       "path": "data/fetched/2026-11-29.txt"
     }
   ],
-  "total_revenue_estimate": 16983.9,
+  "total_revenue_estimate": 16978.91,
   "avg_registration_days": 373,
   "ip_countries": {
     "US": 688,
-    "BR": 50,
+    "BR": 46,
     "FR": 24,
     "DE": 21,
-    "NL": 19,
-    "RU": 10,
+    "NL": 18,
+    "RU": 9,
     "CZ": 8,
     "MD": 7,
     "AE": 6,
     "GB": 6
   },
   "top_shared_ips": {
-    "188.114.96.3": 256,
-    "188.114.97.3": 243,
-    "45.77.200.164": 123,
-    "64.176.195.8": 118,
-    "149.28.63.113": 109,
-    "45.77.102.235": 108,
-    "149.28.42.111": 99,
-    "45.77.110.111": 73,
-    "50.6.138.176": 36,
+    "188.114.96.3": 254,
+    "188.114.97.3": 242,
+    "45.77.200.164": 120,
+    "64.176.195.8": 113,
+    "45.77.102.235": 113,
+    "149.28.63.113": 106,
+    "149.28.42.111": 102,
+    "45.77.110.111": 76,
+    "50.6.138.176": 32,
     "89.117.51.233": 15,
     "69.49.241.129": 13,
     "104.21.58.179": 9,
@@ -4180,12 +4180,12 @@
     "104.21.42.92": 6,
     "185.153.231.141": 6
   },
-  "deployed_count": 1924,
-  "no_ip_count": 1964,
-  "deployment_rate": 49.5,
+  "deployed_count": 1913,
+  "no_ip_count": 1974,
+  "deployment_rate": 49.2,
   "reg_periods": {
     "lt_1yr": 0,
-    "eq_1yr": 3848,
+    "eq_1yr": 3847,
     "yr_2": 20,
     "yr_3plus": 20
   },
@@ -4399,35 +4399,35 @@
     "same_day": 0,
     "within_week": 0,
     "within_month": 0,
-    "older": 3888
+    "older": 3887
   },
-  "avg_catch_age_days": 162,
+  "avg_catch_age_days": 163,
   "fresh_pct": 0.0,
   "burst_days": [
     {
       "date": "2026-06-12",
       "count": 510,
-      "x_avg": 30.3
+      "x_avg": 30.2
     },
     {
       "date": "2026-07-13",
       "count": 158,
-      "x_avg": 9.4
+      "x_avg": 9.3
     },
     {
       "date": "2026-06-15",
       "count": 112,
-      "x_avg": 6.7
+      "x_avg": 6.6
     },
     {
       "date": "2026-06-19",
       "count": 97,
-      "x_avg": 5.8
+      "x_avg": 5.7
     },
     {
       "date": "2026-06-05",
       "count": 75,
-      "x_avg": 4.5
+      "x_avg": 4.4
     },
     {
       "date": "2026-08-26",
@@ -4456,9 +4456,9 @@
     }
   ],
   "top_registrant_emails": {
-    "support@mostbet.com": 25,
-    "id@mostbet.com": 25,
-    "techsupport@mostbet.com": 19,
+    "support@mostbet.com": 24,
+    "id@mostbet.com": 24,
+    "techsupport@mostbet.com": 18,
     "offerpayments@mostbet.com": 6,
     "support@1win.social": 4,
     "hello@aybatbet.com": 2,
@@ -4478,7 +4478,7 @@
     "contact@swislife.online": 1
   },
   "top_registrant_phones": {
-    "+442038077601": 10,
+    "+442038077601": 9,
     "+7-999-999-99-99": 1,
     "0800-131-000": 1,
     "0800-100-101": 1,
@@ -4493,29 +4493,29 @@
   "brand_heatmap": {
     "secure": 15,
     "crypto": 14,
-    "support": 10,
     "trust": 10,
+    "support": 10,
     "wallet": 8,
     "login": 6,
-    "verify": 4,
-    "vault": 4,
     "swap": 4,
+    "vault": 4,
+    "verify": 4,
     "ledger": 4,
     "bitcoin": 3,
     "update": 3,
-    "mint": 2,
+    "bridge": 2,
     "kraken": 2,
     "official": 2,
-    "bridge": 2,
-    "token": 2,
     "binance": 2,
-    "ethereum": 1,
-    "farm": 1
+    "mint": 2,
+    "token": 2,
+    "claim": 1,
+    "coinbase": 1
   },
   "unranked_pct": 99.8,
-  "ranked_count": 8,
+  "ranked_count": 6,
   "correlation_count": 234,
   "correlation_pct": 6.0,
-  "last_updated": "2026-11-29",
-  "latest_reg": "2026-09-19"
+  "last_updated": "2026-11-30",
+  "latest_reg": "2026-09-16"
 }
