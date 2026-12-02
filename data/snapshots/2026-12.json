@@ -1,14 +1,14 @@
 {
   "month": "2026-12",
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "total_domains": 3887,
   "total_revenue": 16978.91,
   "avg_reg_days": 373,
-  "deployment_rate": 47.9,
+  "deployment_rate": 47.0,
   "fresh_pct": 0.0,
   "unranked_pct": 99.8,
   "correlation_pct": 6.0,
-  "serial_registrants": 3,
+  "serial_registrants": 2,
   "top_tld": "icu",
   "top_country": "US",
   "top_brand": "secure"

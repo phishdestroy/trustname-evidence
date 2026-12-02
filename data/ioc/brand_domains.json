@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01",
+  "generated": "2026-12-02",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -34,18 +34,6 @@
       "mineriacrypto.latino",
       "neocrypto.work"
     ],
-    "support": [
-      "0support-resetverif.help",
-      "bmosupportpage.help",
-      "ganduscamsupport.cyou",
-      "mail-support.tech",
-      "myverifsupportuidauth.online",
-      "scotiaaresetsupport1.help",
-      "secureonlinesupport.help",
-      "securesupport.help",
-      "support-pro.site",
-      "tdeasywebsupport.help"
-    ],
     "trust": [
       "get-trustcard.app",
       "premium-trust.app",
@@ -57,6 +45,18 @@
       "trustify.latino",
       "trustlottery.cfd",
       "trustprototype.tech"
+    ],
+    "support": [
+      "0support-resetverif.help",
+      "bmosupportpage.help",
+      "ganduscamsupport.cyou",
+      "mail-support.tech",
+      "myverifsupportuidauth.online",
+      "scotiaaresetsupport1.help",
+      "secureonlinesupport.help",
+      "securesupport.help",
+      "support-pro.site",
+      "tdeasywebsupport.help"
     ],
     "wallet": [
       "bifrostwalletapps.download",
@@ -88,17 +88,17 @@
       "kavault.xyz",
       "vaultlens.wiki"
     ],
-    "ledger": [
-      "beast-ledger.online",
-      "ledger-live.help",
-      "ledgerfirmware.app",
-      "ledgerlive.icu"
-    ],
     "verify": [
       "insta-verify-now.cyou",
       "portal-verify.app",
       "verify-find.sbs",
       "verify-server.sbs"
+    ],
+    "ledger": [
+      "beast-ledger.online",
+      "ledger-live.help",
+      "ledgerfirmware.app",
+      "ledgerlive.icu"
     ],
     "update": [
       "firmware-updater.cloud",
@@ -110,6 +110,18 @@
       "bitcoin.latino",
       "bitcoinfuture.app"
     ],
+    "mint": [
+      "mintanchor.biz",
+      "minter.latino"
+    ],
+    "kraken": [
+      "kraken-signin-session.icu",
+      "kraken-verifizierung.online"
+    ],
+    "token": [
+      "token.latino",
+      "tokensex.online"
+    ],
     "official": [
       "cricfy-official.app",
       "jojobet-official.ink"
@@ -118,27 +130,15 @@
       "binanceinfo.fun",
       "binanceinfo.site"
     ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
-    ],
-    "kraken": [
-      "kraken-signin-session.icu",
-      "kraken-verifizierung.online"
-    ],
-    "mint": [
-      "mintanchor.biz",
-      "minter.latino"
-    ],
     "bridge": [
       "biitbridge.online",
       "bitbridges.online"
     ],
-    "claim": [
-      "claim-cgeb-ab.help"
-    ],
     "ethereum": [
       "ethereum.latino"
+    ],
+    "coinbase": [
+      "coinbase-card.vip"
     ]
   }
 }
