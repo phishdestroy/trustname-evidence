@@ -88,17 +88,17 @@ The notice also provides for transferring the registrar's domains to a qualified
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-02`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-04`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>3,887</strong></td>
 <td align="center"><b>💰 Est. annual value</b><br/><strong>$16,979</strong></td>
 </tr><tr>
-<td align="center"><b>📡 Deployed</b><br/><strong>47.0%</strong></td>
+<td align="center"><b>📡 Deployed</b><br/><strong>46.3%</strong></td>
 <td align="center"><b>✅ IOC classified</b><br/><strong>4,276</strong> (3,293 HIGH)</td>
 </tr><tr>
 <td align="center"><b>⚡ Registered ≤7d</b><br/><strong>0.0%</strong></td>
-<td align="center"><b>🕵️ Serial regs</b><br/><strong>2</strong></td>
+<td align="center"><b>🕵️ Serial regs</b><br/><strong>0</strong></td>
 </tr></table>
 
 <details>
@@ -122,12 +122,12 @@ The notice also provides for transferring the registrar's domains to a qualified
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████        686 (79.5%)
-BR  ░░░░░░░░░░░░░░░░░░         33 (3.8%)
+US  ██████████████████        685 (79.5%)
+BR  ░░░░░░░░░░░░░░░░░░         32 (3.7%)
 FR  ░░░░░░░░░░░░░░░░░░         24 (2.8%)
-DE  ░░░░░░░░░░░░░░░░░░         21 (2.4%)
+DE  ░░░░░░░░░░░░░░░░░░         22 (2.6%)
 NL  ░░░░░░░░░░░░░░░░░░         18 (2.1%)
-RU  ░░░░░░░░░░░░░░░░░░          9 (1.0%)
+RU  ░░░░░░░░░░░░░░░░░░         10 (1.2%)
 MD  ░░░░░░░░░░░░░░░░░░          7 (0.8%)
 AE  ░░░░░░░░░░░░░░░░░░          6 (0.7%)
 ```
@@ -144,15 +144,15 @@ AE  ░░░░░░░░░░░░░░░░░░          6 (0.7%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `swap (4)` &middot; `vault (4)` &middot; `verify (4)` &middot; `ledger (4)` &middot; `update (3)` &middot; `bitcoin (3)` &middot; `mint (2)` &middot; `kraken (2)` &middot; `token (2)`
+`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `vault (4)` &middot; `ledger (4)` &middot; `verify (4)` &middot; `swap (4)` &middot; `update (3)` &middot; `bitcoin (3)` &middot; `mint (2)` &middot; `binance (2)` &middot; `official (2)`
 
 ### 🕵️ Top Serial Registrants — 3 emails with ≥5 domains
 
 | # | Registrant Email (redacted) | Domains |
 |--:|:--|--:|
-| 1 | `sup***@mostbet.com` | **11** |
-| 2 | `i***@mostbet.com` | **11** |
-| 3 | `tec***@mostbet.com` | **9** |
+| 1 | `sup***@mostbet.com` | **8** |
+| 2 | `i***@mostbet.com` | **8** |
+| 3 | `tec***@mostbet.com` | **7** |
 
 ### 📥 Download Threat Intelligence
 
