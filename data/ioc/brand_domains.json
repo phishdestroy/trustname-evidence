@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-06",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -82,6 +82,12 @@
       "kavault.xyz",
       "vaultlens.wiki"
     ],
+    "swap": [
+      "blazesswap.icu",
+      "pumpswappss.fun",
+      "sunswap.fun",
+      "swap.latino"
+    ],
     "verify": [
       "insta-verify-now.cyou",
       "portal-verify.app",
@@ -94,12 +100,6 @@
       "ledgerfirmware.app",
       "ledgerlive.icu"
     ],
-    "swap": [
-      "blazesswap.icu",
-      "pumpswappss.fun",
-      "sunswap.fun",
-      "swap.latino"
-    ],
     "bitcoin": [
       "bitcoin-mastery.app",
       "bitcoin.latino",
@@ -110,13 +110,13 @@
       "live-updates.online",
       "policyupdate.dev"
     ],
-    "mint": [
-      "mintanchor.biz",
-      "minter.latino"
+    "token": [
+      "token.latino",
+      "tokensex.online"
     ],
-    "bridge": [
-      "biitbridge.online",
-      "bitbridges.online"
+    "binance": [
+      "binanceinfo.fun",
+      "binanceinfo.site"
     ],
     "kraken": [
       "kraken-signin-session.icu",
@@ -126,19 +126,19 @@
       "cricfy-official.app",
       "jojobet-official.ink"
     ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
+    "mint": [
+      "mintanchor.biz",
+      "minter.latino"
     ],
-    "binance": [
-      "binanceinfo.fun",
-      "binanceinfo.site"
+    "bridge": [
+      "biitbridge.online",
+      "bitbridges.online"
     ],
-    "account": [
-      "com-account-wallet-12ff.fun"
+    "bybit": [
+      "bybit.ing"
     ],
-    "coinbase": [
-      "coinbase-card.vip"
+    "ethereum": [
+      "ethereum.latino"
     ]
   }
 }
