@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06",
+  "generated": "2026-12-07",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -34,18 +34,6 @@
       "mineriacrypto.latino",
       "neocrypto.work"
     ],
-    "support": [
-      "0support-resetverif.help",
-      "bmosupportpage.help",
-      "ganduscamsupport.cyou",
-      "mail-support.tech",
-      "myverifsupportuidauth.online",
-      "scotiaaresetsupport1.help",
-      "secureonlinesupport.help",
-      "securesupport.help",
-      "support-pro.site",
-      "tdeasywebsupport.help"
-    ],
     "trust": [
       "get-trustcard.app",
       "premium-trust.app",
@@ -57,6 +45,18 @@
       "trustify.latino",
       "trustlottery.cfd",
       "trustprototype.tech"
+    ],
+    "support": [
+      "0support-resetverif.help",
+      "bmosupportpage.help",
+      "ganduscamsupport.cyou",
+      "mail-support.tech",
+      "myverifsupportuidauth.online",
+      "scotiaaresetsupport1.help",
+      "secureonlinesupport.help",
+      "securesupport.help",
+      "support-pro.site",
+      "tdeasywebsupport.help"
     ],
     "wallet": [
       "bifrostwalletapps.download",
@@ -76,6 +76,12 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
+    "verify": [
+      "insta-verify-now.cyou",
+      "portal-verify.app",
+      "verify-find.sbs",
+      "verify-server.sbs"
+    ],
     "vault": [
       "chainsvault.online",
       "holigan-vault.cyou",
@@ -88,39 +94,29 @@
       "sunswap.fun",
       "swap.latino"
     ],
-    "verify": [
-      "insta-verify-now.cyou",
-      "portal-verify.app",
-      "verify-find.sbs",
-      "verify-server.sbs"
-    ],
     "ledger": [
       "beast-ledger.online",
       "ledger-live.help",
       "ledgerfirmware.app",
       "ledgerlive.icu"
     ],
-    "bitcoin": [
-      "bitcoin-mastery.app",
-      "bitcoin.latino",
-      "bitcoinfuture.app"
-    ],
     "update": [
       "firmware-updater.cloud",
       "live-updates.online",
       "policyupdate.dev"
     ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
+    "bitcoin": [
+      "bitcoin-mastery.app",
+      "bitcoin.latino",
+      "bitcoinfuture.app"
     ],
     "binance": [
       "binanceinfo.fun",
       "binanceinfo.site"
     ],
-    "kraken": [
-      "kraken-signin-session.icu",
-      "kraken-verifizierung.online"
+    "bridge": [
+      "biitbridge.online",
+      "bitbridges.online"
     ],
     "official": [
       "cricfy-official.app",
@@ -130,15 +126,19 @@
       "mintanchor.biz",
       "minter.latino"
     ],
-    "bridge": [
-      "biitbridge.online",
-      "bitbridges.online"
+    "kraken": [
+      "kraken-signin-session.icu",
+      "kraken-verifizierung.online"
     ],
-    "bybit": [
-      "bybit.ing"
+    "token": [
+      "token.latino",
+      "tokensex.online"
     ],
-    "ethereum": [
-      "ethereum.latino"
+    "coinbase": [
+      "coinbase-card.vip"
+    ],
+    "defi": [
+      "defi.latino"
     ]
   }
 }

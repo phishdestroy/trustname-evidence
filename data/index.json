@@ -4148,27 +4148,27 @@
   "avg_registration_days": 373,
   "ip_countries": {
     "US": 682,
-    "FR": 24,
     "BR": 24,
+    "FR": 23,
     "DE": 21,
     "NL": 19,
     "RU": 10,
-    "MD": 7,
+    "MD": 8,
     "AE": 6,
     "GB": 6,
     "FI": 6
   },
   "top_shared_ips": {
-    "188.114.96.3": 233,
-    "188.114.97.3": 222,
-    "45.77.102.235": 121,
+    "188.114.96.3": 232,
+    "188.114.97.3": 220,
+    "45.77.102.235": 118,
     "45.77.200.164": 109,
-    "149.28.42.111": 108,
+    "149.28.42.111": 109,
     "64.176.195.8": 105,
-    "149.28.63.113": 100,
-    "45.77.110.111": 87,
+    "149.28.63.113": 101,
+    "45.77.110.111": 88,
     "50.6.138.176": 21,
-    "89.117.51.233": 15,
+    "89.117.51.233": 14,
     "172.67.204.91": 6,
     "185.153.231.141": 6,
     "104.21.52.218": 4,
@@ -4180,16 +4180,16 @@
     "216.24.57.1": 3,
     "45.140.204.42": 3
   },
-  "deployed_count": 1764,
-  "no_ip_count": 2123,
-  "deployment_rate": 45.4,
+  "deployed_count": 1757,
+  "no_ip_count": 2130,
+  "deployment_rate": 45.2,
   "reg_periods": {
     "lt_1yr": 0,
-    "eq_1yr": 3847,
-    "yr_2": 20,
+    "eq_1yr": 3846,
+    "yr_2": 21,
     "yr_3plus": 20
   },
-  "pct_gt_1yr": 1.0,
+  "pct_gt_1yr": 1.1,
   "pct_gt_2yr": 0.5,
   "tld_stats": {
     "icu": {
@@ -4226,7 +4226,7 @@
     },
     "app": {
       "count": 128,
-      "avg_days": 422
+      "avg_days": 424
     },
     "tech": {
       "count": 117,
@@ -4401,7 +4401,7 @@
     "within_month": 0,
     "older": 3887
   },
-  "avg_catch_age_days": 169,
+  "avg_catch_age_days": 170,
   "fresh_pct": 0.0,
   "burst_days": [
     {
@@ -4456,10 +4456,10 @@
     }
   ],
   "top_registrant_emails": {
-    "support@mostbet.com": 5,
-    "techsupport@mostbet.com": 5,
-    "id@mostbet.com": 5,
     "support@1win.social": 4,
+    "support@mostbet.com": 3,
+    "techsupport@mostbet.com": 3,
+    "id@mostbet.com": 3,
     "hello@aybatbet.com": 2,
     "fix@aybatbet.com": 2,
     "st.logic@mail.ru": 1,
@@ -4493,29 +4493,29 @@
   "brand_heatmap": {
     "secure": 15,
     "crypto": 14,
-    "support": 10,
     "trust": 10,
+    "support": 10,
     "wallet": 8,
     "login": 6,
+    "verify": 4,
     "vault": 4,
     "swap": 4,
-    "verify": 4,
     "ledger": 4,
-    "bitcoin": 3,
     "update": 3,
-    "token": 2,
+    "bitcoin": 3,
     "binance": 2,
-    "kraken": 2,
+    "bridge": 2,
     "official": 2,
     "mint": 2,
-    "bridge": 2,
-    "bybit": 1,
-    "ethereum": 1
+    "kraken": 2,
+    "token": 2,
+    "coinbase": 1,
+    "defi": 1
   },
   "unranked_pct": 99.8,
   "ranked_count": 6,
   "correlation_count": 234,
   "correlation_pct": 6.0,
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "latest_reg": "2026-09-16"
 }
