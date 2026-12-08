@@ -88,7 +88,7 @@ The notice also provides for transferring the registrar's domains to a qualified
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-07`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-08`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>3,887</strong></td>
@@ -122,13 +122,13 @@ The notice also provides for transferring the registrar's domains to a qualified
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████        682 (80.4%)
+US  ██████████████████        681 (80.3%)
 BR  ░░░░░░░░░░░░░░░░░░         24 (2.8%)
 FR  ░░░░░░░░░░░░░░░░░░         23 (2.7%)
 DE  ░░░░░░░░░░░░░░░░░░         21 (2.5%)
 NL  ░░░░░░░░░░░░░░░░░░         19 (2.2%)
 RU  ░░░░░░░░░░░░░░░░░░         10 (1.2%)
-MD  ░░░░░░░░░░░░░░░░░░          8 (0.9%)
+MD  ░░░░░░░░░░░░░░░░░░          9 (1.1%)
 AE  ░░░░░░░░░░░░░░░░░░          6 (0.7%)
 ```
 
@@ -144,7 +144,7 @@ AE  ░░░░░░░░░░░░░░░░░░          6 (0.7%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `verify (4)` &middot; `vault (4)` &middot; `swap (4)` &middot; `ledger (4)` &middot; `update (3)` &middot; `bitcoin (3)` &middot; `binance (2)` &middot; `bridge (2)` &middot; `official (2)`
+`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `ledger (4)` &middot; `vault (4)` &middot; `verify (4)` &middot; `swap (4)` &middot; `bitcoin (3)` &middot; `update (3)` &middot; `official (2)` &middot; `binance (2)` &middot; `mint (2)`
 
 ### 📥 Download Threat Intelligence
 
