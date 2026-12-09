@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08",
+  "generated": "2026-12-09",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -34,18 +34,6 @@
       "mineriacrypto.latino",
       "neocrypto.work"
     ],
-    "trust": [
-      "get-trustcard.app",
-      "premium-trust.app",
-      "premium-trust.icu",
-      "test-lux-trust-1.sbs",
-      "thetrustcard.site",
-      "trustcard.link",
-      "trustfee.icu",
-      "trustify.latino",
-      "trustlottery.cfd",
-      "trustprototype.tech"
-    ],
     "support": [
       "0support-resetverif.help",
       "bmosupportpage.help",
@@ -57,6 +45,18 @@
       "securesupport.help",
       "support-pro.site",
       "tdeasywebsupport.help"
+    ],
+    "trust": [
+      "get-trustcard.app",
+      "premium-trust.app",
+      "premium-trust.icu",
+      "test-lux-trust-1.sbs",
+      "thetrustcard.site",
+      "trustcard.link",
+      "trustfee.icu",
+      "trustify.latino",
+      "trustlottery.cfd",
+      "trustprototype.tech"
     ],
     "wallet": [
       "bifrostwalletapps.download",
@@ -76,6 +76,18 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
+    "swap": [
+      "blazesswap.icu",
+      "pumpswappss.fun",
+      "sunswap.fun",
+      "swap.latino"
+    ],
+    "verify": [
+      "insta-verify-now.cyou",
+      "portal-verify.app",
+      "verify-find.sbs",
+      "verify-server.sbs"
+    ],
     "ledger": [
       "beast-ledger.online",
       "ledger-live.help",
@@ -88,31 +100,27 @@
       "kavault.xyz",
       "vaultlens.wiki"
     ],
-    "verify": [
-      "insta-verify-now.cyou",
-      "portal-verify.app",
-      "verify-find.sbs",
-      "verify-server.sbs"
-    ],
-    "swap": [
-      "blazesswap.icu",
-      "pumpswappss.fun",
-      "sunswap.fun",
-      "swap.latino"
+    "update": [
+      "firmware-updater.cloud",
+      "live-updates.online",
+      "policyupdate.dev"
     ],
     "bitcoin": [
       "bitcoin-mastery.app",
       "bitcoin.latino",
       "bitcoinfuture.app"
     ],
-    "update": [
-      "firmware-updater.cloud",
-      "live-updates.online",
-      "policyupdate.dev"
-    ],
     "official": [
       "cricfy-official.app",
       "jojobet-official.ink"
+    ],
+    "kraken": [
+      "kraken-signin-session.icu",
+      "kraken-verifizierung.online"
+    ],
+    "bridge": [
+      "biitbridge.online",
+      "bitbridges.online"
     ],
     "binance": [
       "binanceinfo.fun",
@@ -126,19 +134,11 @@
       "token.latino",
       "tokensex.online"
     ],
-    "kraken": [
-      "kraken-signin-session.icu",
-      "kraken-verifizierung.online"
-    ],
-    "bridge": [
-      "biitbridge.online",
-      "bitbridges.online"
+    "claim": [
+      "claim-cgeb-ab.help"
     ],
     "bybit": [
       "bybit.ing"
-    ],
-    "coinbase": [
-      "coinbase-card.vip"
     ]
   }
 }
