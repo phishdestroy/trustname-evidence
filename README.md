@@ -88,11 +88,11 @@ The notice also provides for transferring the registrar's domains to a qualified
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-09`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-10`
 
 <table align="center"><tr>
-<td align="center"><b>📦 Domains tracked</b><br/><strong>3,887</strong></td>
-<td align="center"><b>💰 Est. annual value</b><br/><strong>$16,979</strong></td>
+<td align="center"><b>📦 Domains tracked</b><br/><strong>3,884</strong></td>
+<td align="center"><b>💰 Est. annual value</b><br/><strong>$16,955</strong></td>
 </tr><tr>
 <td align="center"><b>📡 Deployed</b><br/><strong>45.1%</strong></td>
 <td align="center"><b>✅ IOC classified</b><br/><strong>4,276</strong> (3,293 HIGH)</td>
@@ -116,20 +116,20 @@ The notice also provides for transferring the registrar's domains to a qualified
 | `.cam` | 176 | 365d | $878 |
 | `.site` | 174 | 365d | $868 |
 | `.cfd` | 153 | 365d | $763 |
-| `.app` | 128 | 424d | $1,792 |
+| `.app` | 127 | 422d | $1,778 |
 | `.tech` | 117 | 365d | $1,169 |
 
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████        680 (80.2%)
+US  ██████████████████        677 (79.8%)
 BR  ░░░░░░░░░░░░░░░░░░         24 (2.8%)
 FR  ░░░░░░░░░░░░░░░░░░         23 (2.7%)
 DE  ░░░░░░░░░░░░░░░░░░         21 (2.5%)
 NL  ░░░░░░░░░░░░░░░░░░         20 (2.4%)
-MD  ░░░░░░░░░░░░░░░░░░         10 (1.2%)
-RU  ░░░░░░░░░░░░░░░░░░         10 (1.2%)
-GB  ░░░░░░░░░░░░░░░░░░          6 (0.7%)
+MD  ░░░░░░░░░░░░░░░░░░         12 (1.4%)
+RU  ░░░░░░░░░░░░░░░░░░          8 (0.9%)
+GB  ░░░░░░░░░░░░░░░░░░          7 (0.8%)
 ```
 
 ### 📈 Registration Burst Days
@@ -137,14 +137,14 @@ GB  ░░░░░░░░░░░░░░░░░░          6 (0.7%)
 | Date | Domains | × Average |
 |:--|--:|--:|
 | `2026-06-12` | 510 | **30.2×** 🚨 |
-| `2026-07-13` | 158 | **9.3×** 🚨 |
+| `2026-07-13` | 158 | **9.4×** 🚨 |
 | `2026-06-15` | 112 | **6.6×** 🚨 |
 | `2026-06-19` | 97 | **5.7×** 🚨 |
 | `2026-06-05` | 75 | **4.4×** 🔥 |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`secure (15)` &middot; `crypto (14)` &middot; `support (10)` &middot; `trust (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `swap (4)` &middot; `verify (4)` &middot; `ledger (4)` &middot; `vault (4)` &middot; `update (3)` &middot; `bitcoin (3)` &middot; `official (2)` &middot; `kraken (2)` &middot; `bridge (2)`
+`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `ledger (4)` &middot; `verify (4)` &middot; `vault (4)` &middot; `swap (4)` &middot; `update (3)` &middot; `bitcoin (3)` &middot; `mint (2)` &middot; `token (2)` &middot; `kraken (2)`
 
 ### 📥 Download Threat Intelligence
 
