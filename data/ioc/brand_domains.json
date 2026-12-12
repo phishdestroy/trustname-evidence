@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11",
+  "generated": "2026-12-12",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -76,29 +76,29 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
-    "verify": [
-      "insta-verify-now.cyou",
-      "portal-verify.app",
-      "verify-find.sbs",
-      "verify-server.sbs"
-    ],
     "vault": [
       "chainsvault.online",
       "holigan-vault.cyou",
       "kavault.xyz",
       "vaultlens.wiki"
     ],
-    "ledger": [
-      "beast-ledger.online",
-      "ledger-live.help",
-      "ledgerfirmware.app",
-      "ledgerlive.icu"
-    ],
     "swap": [
       "blazesswap.icu",
       "pumpswappss.fun",
       "sunswap.fun",
       "swap.latino"
+    ],
+    "verify": [
+      "insta-verify-now.cyou",
+      "portal-verify.app",
+      "verify-find.sbs",
+      "verify-server.sbs"
+    ],
+    "ledger": [
+      "beast-ledger.online",
+      "ledger-live.help",
+      "ledgerfirmware.app",
+      "ledgerlive.icu"
     ],
     "update": [
       "firmware-updater.cloud",
@@ -114,31 +114,31 @@
       "mintanchor.biz",
       "minter.latino"
     ],
+    "token": [
+      "token.latino",
+      "tokensex.online"
+    ],
     "bridge": [
       "biitbridge.online",
       "bitbridges.online"
-    ],
-    "binance": [
-      "binanceinfo.fun",
-      "binanceinfo.site"
     ],
     "kraken": [
       "kraken-signin-session.icu",
       "kraken-verifizierung.online"
     ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
+    "binance": [
+      "binanceinfo.fun",
+      "binanceinfo.site"
     ],
     "official": [
       "cricfy-official.app",
       "jojobet-official.ink"
     ],
-    "farm": [
-      "moneyfarm.latino"
+    "account": [
+      "com-account-wallet-12ff.fun"
     ],
-    "solana": [
-      "instasolana.bond"
+    "defi": [
+      "defi.latino"
     ]
   }
 }
