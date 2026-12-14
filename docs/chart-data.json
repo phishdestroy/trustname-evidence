@@ -3813,7 +3813,7 @@
     {
       "date": "2026-08-24",
       "count": 183,
-      "revenue": 139.62,
+      "revenue": 125.62,
       "path": "data/new/2026/08/2026-08-24.txt"
     },
     {
@@ -4070,7 +4070,7 @@
     }
   ],
   "total_new_all_time": 22344,
-  "total_domains": 3878,
+  "total_domains": 3877,
   "new_since_last_fetch": 0,
   "fetch_log": [
     {
@@ -4144,48 +4144,48 @@
       "path": "data/fetched/2026-11-29.txt"
     }
   ],
-  "total_revenue_estimate": 16925.99,
+  "total_revenue_estimate": 16911.99,
   "avg_registration_days": 373,
   "ip_countries": {
-    "US": 675,
+    "US": 674,
     "BR": 24,
     "FR": 23,
+    "NL": 21,
     "DE": 20,
-    "NL": 20,
+    "CZ": 16,
     "MD": 13,
-    "RU": 9,
-    "FI": 7,
-    "CZ": 7,
+    "FI": 8,
+    "RU": 8,
     "GB": 6
   },
   "top_shared_ips": {
-    "188.114.97.3": 222,
-    "188.114.96.3": 220,
-    "64.176.195.8": 119,
-    "45.77.102.235": 111,
-    "149.28.42.111": 107,
-    "45.77.200.164": 106,
-    "149.28.63.113": 106,
-    "45.77.110.111": 81,
+    "188.114.97.3": 228,
+    "188.114.96.3": 213,
+    "64.176.195.8": 117,
+    "149.28.63.113": 111,
+    "149.28.42.111": 110,
+    "45.77.102.235": 110,
+    "45.77.200.164": 105,
+    "45.77.110.111": 77,
     "50.6.138.176": 21,
+    "176.97.75.178": 15,
     "89.117.51.233": 14,
     "91.199.133.247": 6,
-    "176.97.75.178": 6,
     "185.153.231.141": 6,
     "104.21.32.1": 5,
     "104.21.16.1": 4,
-    "104.21.52.218": 4,
     "2.58.82.122": 4,
     "104.168.101.28": 3,
     "64.29.17.1": 3,
-    "69.49.241.129": 3
+    "69.49.241.129": 3,
+    "217.60.39.248": 3
   },
-  "deployed_count": 1745,
-  "no_ip_count": 2133,
-  "deployment_rate": 45.0,
+  "deployed_count": 1747,
+  "no_ip_count": 2130,
+  "deployment_rate": 45.1,
   "reg_periods": {
     "lt_1yr": 0,
-    "eq_1yr": 3838,
+    "eq_1yr": 3837,
     "yr_2": 20,
     "yr_3plus": 20
   },
@@ -4225,7 +4225,7 @@
       "avg_days": 365
     },
     "app": {
-      "count": 127,
+      "count": 126,
       "avg_days": 422
     },
     "tech": {
@@ -4323,10 +4323,10 @@
       "pct": 4.5
     },
     "app": {
-      "count": 127,
+      "count": 126,
       "price": 14.0,
-      "revenue": 1778.0,
-      "pct": 10.5
+      "revenue": 1764.0,
+      "pct": 10.4
     },
     "tech": {
       "count": 117,
@@ -4399,15 +4399,15 @@
     "same_day": 0,
     "within_week": 0,
     "within_month": 0,
-    "older": 3878
+    "older": 3877
   },
-  "avg_catch_age_days": 175,
+  "avg_catch_age_days": 177,
   "fresh_pct": 0.0,
   "burst_days": [
     {
       "date": "2026-06-12",
       "count": 510,
-      "x_avg": 30.2
+      "x_avg": 30.3
     },
     {
       "date": "2026-07-13",
@@ -4493,29 +4493,29 @@
   "brand_heatmap": {
     "secure": 15,
     "crypto": 14,
-    "trust": 10,
     "support": 10,
+    "trust": 10,
     "wallet": 8,
     "login": 6,
-    "vault": 4,
     "swap": 4,
-    "verify": 4,
     "ledger": 4,
-    "update": 3,
+    "vault": 4,
+    "verify": 4,
     "bitcoin": 3,
-    "mint": 2,
-    "token": 2,
+    "update": 3,
     "bridge": 2,
     "kraken": 2,
-    "binance": 2,
+    "token": 2,
+    "mint": 2,
     "official": 2,
-    "account": 1,
-    "defi": 1
+    "binance": 2,
+    "ethereum": 1,
+    "coinbase": 1
   },
   "unranked_pct": 99.9,
   "ranked_count": 5,
   "correlation_count": 233,
   "correlation_pct": 6.0,
-  "last_updated": "2026-12-12",
+  "last_updated": "2026-12-14",
   "latest_reg": "2026-09-16"
 }
