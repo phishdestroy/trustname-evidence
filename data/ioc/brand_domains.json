@@ -34,18 +34,6 @@
       "mineriacrypto.latino",
       "neocrypto.work"
     ],
-    "support": [
-      "0support-resetverif.help",
-      "bmosupportpage.help",
-      "ganduscamsupport.cyou",
-      "mail-support.tech",
-      "myverifsupportuidauth.online",
-      "scotiaaresetsupport1.help",
-      "secureonlinesupport.help",
-      "securesupport.help",
-      "support-pro.site",
-      "tdeasywebsupport.help"
-    ],
     "trust": [
       "get-trustcard.app",
       "premium-trust.app",
@@ -57,6 +45,18 @@
       "trustify.latino",
       "trustlottery.cfd",
       "trustprototype.tech"
+    ],
+    "support": [
+      "0support-resetverif.help",
+      "bmosupportpage.help",
+      "ganduscamsupport.cyou",
+      "mail-support.tech",
+      "myverifsupportuidauth.online",
+      "scotiaaresetsupport1.help",
+      "secureonlinesupport.help",
+      "securesupport.help",
+      "support-pro.site",
+      "tdeasywebsupport.help"
     ],
     "wallet": [
       "bifrostwalletapps.download",
@@ -76,12 +76,6 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
-    "swap": [
-      "blazesswap.icu",
-      "pumpswappss.fun",
-      "sunswap.fun",
-      "swap.latino"
-    ],
     "ledger": [
       "beast-ledger.online",
       "ledger-live.help",
@@ -100,15 +94,21 @@
       "verify-find.sbs",
       "verify-server.sbs"
     ],
-    "bitcoin": [
-      "bitcoin-mastery.app",
-      "bitcoin.latino",
-      "bitcoinfuture.app"
+    "swap": [
+      "blazesswap.icu",
+      "pumpswappss.fun",
+      "sunswap.fun",
+      "swap.latino"
     ],
     "update": [
       "firmware-updater.cloud",
       "live-updates.online",
       "policyupdate.dev"
+    ],
+    "bitcoin": [
+      "bitcoin-mastery.app",
+      "bitcoin.latino",
+      "bitcoinfuture.app"
     ],
     "bridge": [
       "biitbridge.online",
@@ -118,24 +118,24 @@
       "kraken-signin-session.icu",
       "kraken-verifizierung.online"
     ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
-    ],
     "mint": [
       "mintanchor.biz",
       "minter.latino"
-    ],
-    "official": [
-      "cricfy-official.app",
-      "jojobet-official.ink"
     ],
     "binance": [
       "binanceinfo.fun",
       "binanceinfo.site"
     ],
-    "ethereum": [
-      "ethereum.latino"
+    "official": [
+      "cricfy-official.app",
+      "jojobet-official.ink"
+    ],
+    "token": [
+      "token.latino",
+      "tokensex.online"
+    ],
+    "defi": [
+      "defi.latino"
     ],
     "coinbase": [
       "coinbase-card.vip"

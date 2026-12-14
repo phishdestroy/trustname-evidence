@@ -144,7 +144,7 @@ FI  ░░░░░░░░░░░░░░░░░░          8 (0.9%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`secure (15)` &middot; `crypto (14)` &middot; `support (10)` &middot; `trust (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `swap (4)` &middot; `ledger (4)` &middot; `vault (4)` &middot; `verify (4)` &middot; `bitcoin (3)` &middot; `update (3)` &middot; `bridge (2)` &middot; `kraken (2)` &middot; `token (2)`
+`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `ledger (4)` &middot; `vault (4)` &middot; `verify (4)` &middot; `swap (4)` &middot; `update (3)` &middot; `bitcoin (3)` &middot; `bridge (2)` &middot; `kraken (2)` &middot; `mint (2)`
 
 ### 📥 Download Threat Intelligence
 
