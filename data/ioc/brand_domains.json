@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -76,12 +76,6 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
-    "ledger": [
-      "beast-ledger.online",
-      "ledger-live.help",
-      "ledgerfirmware.app",
-      "ledgerlive.icu"
-    ],
     "vault": [
       "chainsvault.online",
       "holigan-vault.cyou",
@@ -94,21 +88,43 @@
       "verify-find.sbs",
       "verify-server.sbs"
     ],
+    "ledger": [
+      "beast-ledger.online",
+      "ledger-live.help",
+      "ledgerfirmware.app",
+      "ledgerlive.icu"
+    ],
     "swap": [
       "blazesswap.icu",
       "pumpswappss.fun",
       "sunswap.fun",
       "swap.latino"
     ],
+    "bitcoin": [
+      "bitcoin-mastery.app",
+      "bitcoin.latino",
+      "bitcoinfuture.app"
+    ],
     "update": [
       "firmware-updater.cloud",
       "live-updates.online",
       "policyupdate.dev"
     ],
-    "bitcoin": [
-      "bitcoin-mastery.app",
-      "bitcoin.latino",
-      "bitcoinfuture.app"
+    "token": [
+      "token.latino",
+      "tokensex.online"
+    ],
+    "mint": [
+      "mintanchor.biz",
+      "minter.latino"
+    ],
+    "official": [
+      "cricfy-official.app",
+      "jojobet-official.ink"
+    ],
+    "binance": [
+      "binanceinfo.fun",
+      "binanceinfo.site"
     ],
     "bridge": [
       "biitbridge.online",
@@ -118,27 +134,11 @@
       "kraken-signin-session.icu",
       "kraken-verifizierung.online"
     ],
-    "mint": [
-      "mintanchor.biz",
-      "minter.latino"
+    "bybit": [
+      "bybit.ing"
     ],
-    "binance": [
-      "binanceinfo.fun",
-      "binanceinfo.site"
-    ],
-    "official": [
-      "cricfy-official.app",
-      "jojobet-official.ink"
-    ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
-    ],
-    "defi": [
-      "defi.latino"
-    ],
-    "coinbase": [
-      "coinbase-card.vip"
+    "solana": [
+      "instasolana.bond"
     ]
   }
 }
