@@ -88,7 +88,7 @@ The notice also provides for transferring the registrar's domains to a qualified
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-15`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-16`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>3,877</strong></td>
@@ -144,7 +144,7 @@ FI  ░░░░░░░░░░░░░░░░░░          8 (0.9%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `vault (4)` &middot; `verify (4)` &middot; `ledger (4)` &middot; `swap (4)` &middot; `bitcoin (3)` &middot; `update (3)` &middot; `token (2)` &middot; `mint (2)` &middot; `official (2)`
+`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `swap (4)` &middot; `ledger (4)` &middot; `verify (4)` &middot; `vault (4)` &middot; `update (3)` &middot; `bitcoin (3)` &middot; `mint (2)` &middot; `official (2)` &middot; `bridge (2)`
 
 ### 📥 Download Threat Intelligence
 

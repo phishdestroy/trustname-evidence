@@ -4401,7 +4401,7 @@
     "within_month": 0,
     "older": 3877
   },
-  "avg_catch_age_days": 178,
+  "avg_catch_age_days": 179,
   "fresh_pct": 0.0,
   "burst_days": [
     {
@@ -4497,25 +4497,25 @@
     "support": 10,
     "wallet": 8,
     "login": 6,
-    "vault": 4,
-    "verify": 4,
-    "ledger": 4,
     "swap": 4,
-    "bitcoin": 3,
+    "ledger": 4,
+    "verify": 4,
+    "vault": 4,
     "update": 3,
-    "token": 2,
+    "bitcoin": 3,
     "mint": 2,
     "official": 2,
-    "binance": 2,
     "bridge": 2,
+    "token": 2,
+    "binance": 2,
     "kraken": 2,
-    "bybit": 1,
-    "solana": 1
+    "claim": 1,
+    "coinbase": 1
   },
   "unranked_pct": 99.9,
   "ranked_count": 5,
   "correlation_count": 233,
   "correlation_pct": 6.0,
-  "last_updated": "2026-12-15",
+  "last_updated": "2026-12-16",
   "latest_reg": "2026-09-16"
 }

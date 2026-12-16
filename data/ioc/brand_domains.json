@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -76,17 +76,11 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
-    "vault": [
-      "chainsvault.online",
-      "holigan-vault.cyou",
-      "kavault.xyz",
-      "vaultlens.wiki"
-    ],
-    "verify": [
-      "insta-verify-now.cyou",
-      "portal-verify.app",
-      "verify-find.sbs",
-      "verify-server.sbs"
+    "swap": [
+      "blazesswap.icu",
+      "pumpswappss.fun",
+      "sunswap.fun",
+      "swap.latino"
     ],
     "ledger": [
       "beast-ledger.online",
@@ -94,25 +88,27 @@
       "ledgerfirmware.app",
       "ledgerlive.icu"
     ],
-    "swap": [
-      "blazesswap.icu",
-      "pumpswappss.fun",
-      "sunswap.fun",
-      "swap.latino"
+    "verify": [
+      "insta-verify-now.cyou",
+      "portal-verify.app",
+      "verify-find.sbs",
+      "verify-server.sbs"
     ],
-    "bitcoin": [
-      "bitcoin-mastery.app",
-      "bitcoin.latino",
-      "bitcoinfuture.app"
+    "vault": [
+      "chainsvault.online",
+      "holigan-vault.cyou",
+      "kavault.xyz",
+      "vaultlens.wiki"
     ],
     "update": [
       "firmware-updater.cloud",
       "live-updates.online",
       "policyupdate.dev"
     ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
+    "bitcoin": [
+      "bitcoin-mastery.app",
+      "bitcoin.latino",
+      "bitcoinfuture.app"
     ],
     "mint": [
       "mintanchor.biz",
@@ -122,23 +118,27 @@
       "cricfy-official.app",
       "jojobet-official.ink"
     ],
-    "binance": [
-      "binanceinfo.fun",
-      "binanceinfo.site"
-    ],
     "bridge": [
       "biitbridge.online",
       "bitbridges.online"
+    ],
+    "token": [
+      "token.latino",
+      "tokensex.online"
+    ],
+    "binance": [
+      "binanceinfo.fun",
+      "binanceinfo.site"
     ],
     "kraken": [
       "kraken-signin-session.icu",
       "kraken-verifizierung.online"
     ],
-    "bybit": [
-      "bybit.ing"
+    "claim": [
+      "claim-cgeb-ab.help"
     ],
-    "solana": [
-      "instasolana.bond"
+    "coinbase": [
+      "coinbase-card.vip"
     ]
   }
 }
