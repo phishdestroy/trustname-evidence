@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/phishdestroy/trustname-evidence/main/docs/assets/banner.gif" width="100%"/>
+<img src="https://raw.githubusercontent.com/phishdestroy/trustname-evidence/main/docs/assets/banner.gif" width="100%" alt="Trustname.com / Fewmoretaps OÜ registrar zone evidence banner — PhishDestroy"/>
 </div>
 
 <div align="center">
@@ -237,7 +237,7 @@ This repository is the **Phase II evidence package** of the PhishDestroy investi
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 ## 2 · Subject
 
@@ -254,7 +254,7 @@ This repository is the **Phase II evidence package** of the PhishDestroy investi
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 ## 3 · Scope and Coverage
 
@@ -274,7 +274,7 @@ This repository is the **Phase II evidence package** of the PhishDestroy investi
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 ## 4 · Methodology
 
@@ -298,7 +298,7 @@ This repository is the **Phase II evidence package** of the PhishDestroy investi
 | | |
 |---|---|
 | **Runtime** | Playwright 1.40 + `playwright-stealth v2`, headless Chromium |
-| **Isolation** | new browser context per domain (prevents `TargetClosedError` cascade) |
+| **Isolation** | New browser context per domain (prevents `TargetClosedError` cascade) |
 | **Capture** | Full-page screenshot 1280 × 800, DOM dump, form-field inventory |
 
 **Form-field semantic flags:**
@@ -333,7 +333,7 @@ This repository is the **Phase II evidence package** of the PhishDestroy investi
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -347,12 +347,12 @@ This repository is the **Phase II evidence package** of the PhishDestroy investi
 | Metric | Value |
 |---|---:|
 | 🧮 **Total domains scanned (June 2026)** | **18,719** |
-| 💀 Dead / parked / error | 6,616 (35.3 %) |
-| 💚 Active with content | 12,088 (64.6 %) |
+| 💀 Dead / parked / error | 6,616 (35.3%) |
+| 💚 Active with content | 12,088 (64.6%) |
 | 🔴 **HIGH severity** | **3,292** |
 | 🟠 **MEDIUM severity** | **983** |
 | ⚠ **Total malicious (HIGH + MEDIUM)** | **4,275** |
-| 🚨 **Malicious share of active content** | **35.4 %** |
+| 🚨 **Malicious share of active content** | **35.4%** |
 | ☁ Behind Cloudflare | 2,072 |
 | 📷 Screenshots captured | 1,953 |
 | 🧩 CAPTCHAs bypassed | 92 |
@@ -391,7 +391,7 @@ This repository is the **Phase II evidence package** of the PhishDestroy investi
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 ## 🕸 Operator Clusters
 
@@ -410,18 +410,18 @@ Shared fingerprint = same hosting stack / same operator template — evidence of
 | 🖼 `1869784862`   | `favicon_mmh3` | 34 | 🪙 PHISHING_CRYPTO — Solana drainer cluster |
 | 🔑 `a1b77bce0100` | `server_fp` | 28 | ☣ MALWARE_DIST — Binance impersonation |
 
-> 🎯 A single server fingerprint `811e0897f489` accounts for **21.9 %** of the 7,641 records in the [June 2026 HTTP scan snapshot](https://phishdestroy.github.io/trustname-evidence/domains.html).
+> 🎯 A single server fingerprint `811e0897f489` accounts for **21.9%** of the 7,641 records in the [June 2026 HTTP scan snapshot](https://phishdestroy.github.io/trustname-evidence/domains.html).
 > The "Elon" favicon cluster identified here directly extends the six-domain operator group described in Phase I.
 
 Full cluster data: [`case/CLUSTERS.md`](case/CLUSTERS.md)
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 ## 📦 Evidence Archive
 
-All artefacts are content-addressed by SHA-256 to support chain-of-custody verification.
+All artifacts are content-addressed by SHA-256 to support chain-of-custody verification.
 
 | Path | Size | SHA-256 (16) | Contents |
 |---|---:|---|---|
@@ -452,7 +452,7 @@ cd docs/screenshots && sha256sum -c ../../evidence/HASHES.txt
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 ## 🎯 Notable Confirmed Cases
 
@@ -470,7 +470,7 @@ Full per-domain narrative: [`case/HIGH_SEVERITY.md`](case/HIGH_SEVERITY.md)
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -497,7 +497,7 @@ Fewmoretaps OÜ collects registration revenue from operators conducting wire fra
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 ## 📂 Repository Structure
 
@@ -542,7 +542,7 @@ trustname-evidence/
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 ## 🌐 PhishDestroy
 
@@ -554,15 +554,15 @@ trustname-evidence/
 
 **PhishDestroy** is an independent anti-phishing and anti-fraud research project. Our work includes:
 
-- **Domain abuse detection at scale** — complete-zone scans of accused-bulletproof registrars, real-time IOC feed publication, infrastructure clustering
+- **Domain abuse detection at scale** — complete-zone scans of registrars accused of operating as bulletproof, real-time IOC feed publication, infrastructure clustering
 - **Operator attribution** — corporate-registry forensics, payment-rail tracing, fake-review forensics, infrastructure mapping
 - **Public evidence packages** — TLP:CLEAR, MIT-licensed, formatted for ICANN compliance, law-enforcement intake, and academic citation
 
 > 🌐 Main site & research index: **[phishdestroy.io](https://phishdestroy.io/)**
-> 📚 Investigation archive: **[phishdestroy.io/articles](https://phishdestroy.io/)**
+> 📚 Investigation archive: **[phishdestroy.io/blog](https://phishdestroy.io/blog/)**
 > 🐙 Code & datasets: **[github.com/phishdestroy](https://github.com/phishdestroy)**
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 ## 🌐 Mirrors and Long-Term Access
 
@@ -576,7 +576,7 @@ trustname-evidence/
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 ## 📚 Citation
 
@@ -602,7 +602,7 @@ https://github.com/phishdestroy/trustname-evidence
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -634,7 +634,7 @@ This research documents objectively verifiable facts: domain registration patter
 
 Publication of factual evidence of contractual non-compliance with ICANN's abuse-response requirements is not defamation — it is the function those requirements were designed to enable. Registrars that maintain functional abuse response pipelines have nothing to fear from this disclosure.
 
-If Trustname disputes any finding: submit documented evidence via [phishdestroy.io](https://phishdestroy.io). Findings supported by evidence will be corrected in a timestamped update.
+If Trustname disputes any finding: submit documented evidence via [phishdestroy.io](https://phishdestroy.io). Findings shown by evidence to be wrong will be corrected in a timestamped update.
 
 | | |
 |---|---|
@@ -647,7 +647,7 @@ If Trustname disputes any finding: submit documented evidence via [phishdestroy.
 
 ---
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 
 </details>
 
@@ -670,7 +670,7 @@ This investigation is part of a series documenting abuse handling and fraud infr
 
 ### The Operators — Belarusian, Not Estonian
 
-**Fewmoretaps ÖÜ** is registered in Estonia but operated entirely by Belarusian nationals with zero legitimate business activity:
+**Fewmoretaps OÜ** is registered in Estonia but operated entirely by Belarusian nationals with zero legitimate business activity:
 
 **Original Founder (2021–2023):**
 | Field | Detail |
@@ -713,7 +713,7 @@ Estonia is used exclusively as a jurisdiction of convenience. The company has **
 
 The gap between the marketing front and the corporate reality is not a discrepancy — it is the business model.
 
-### Crypto Wallets (Accept Monero — Untraceable)
+### Crypto Wallets (Accepts Monero — Untraceable)
 
 | Asset | Address |
 |--|--|
@@ -767,7 +767,7 @@ Trustname operates **two registrar-owned privacy proxy services** to shield its 
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" alt="">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6ea8d7,100:da3633&height=80&section=footer" width="100%" alt="footer"/>
 
 **PhishDestroy Research** · Phase II · June 2026 · TLP:CLEAR
