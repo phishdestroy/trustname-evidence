@@ -88,13 +88,13 @@ The notice also provides for transferring the registrar's domains to a qualified
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-16`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-17`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>3,877</strong></td>
 <td align="center"><b>💰 Est. annual value</b><br/><strong>$16,912</strong></td>
 </tr><tr>
-<td align="center"><b>📡 Deployed</b><br/><strong>45.0%</strong></td>
+<td align="center"><b>📡 Deployed</b><br/><strong>44.9%</strong></td>
 <td align="center"><b>✅ IOC classified</b><br/><strong>4,276</strong> (3,293 HIGH)</td>
 </tr><tr>
 <td align="center"><b>⚡ Registered ≤7d</b><br/><strong>0.0%</strong></td>
@@ -127,7 +127,7 @@ BR  ░░░░░░░░░░░░░░░░░░         23 (2.7%)
 FR  ░░░░░░░░░░░░░░░░░░         22 (2.6%)
 NL  ░░░░░░░░░░░░░░░░░░         20 (2.3%)
 DE  ░░░░░░░░░░░░░░░░░░         20 (2.3%)
-CZ  ░░░░░░░░░░░░░░░░░░         19 (2.2%)
+CZ  ░░░░░░░░░░░░░░░░░░         20 (2.3%)
 MD  ░░░░░░░░░░░░░░░░░░         13 (1.5%)
 FI  ░░░░░░░░░░░░░░░░░░          8 (0.9%)
 ```
@@ -144,7 +144,7 @@ FI  ░░░░░░░░░░░░░░░░░░          8 (0.9%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `swap (4)` &middot; `ledger (4)` &middot; `verify (4)` &middot; `vault (4)` &middot; `update (3)` &middot; `bitcoin (3)` &middot; `mint (2)` &middot; `official (2)` &middot; `bridge (2)`
+`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `vault (4)` &middot; `verify (4)` &middot; `ledger (4)` &middot; `swap (4)` &middot; `bitcoin (3)` &middot; `update (3)` &middot; `binance (2)` &middot; `token (2)` &middot; `kraken (2)`
 
 ### 📥 Download Threat Intelligence
 

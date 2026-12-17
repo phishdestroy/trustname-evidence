@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16",
+  "generated": "2026-12-17",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -76,17 +76,11 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
-    "swap": [
-      "blazesswap.icu",
-      "pumpswappss.fun",
-      "sunswap.fun",
-      "swap.latino"
-    ],
-    "ledger": [
-      "beast-ledger.online",
-      "ledger-live.help",
-      "ledgerfirmware.app",
-      "ledgerlive.icu"
+    "vault": [
+      "chainsvault.online",
+      "holigan-vault.cyou",
+      "kavault.xyz",
+      "vaultlens.wiki"
     ],
     "verify": [
       "insta-verify-now.cyou",
@@ -94,51 +88,57 @@
       "verify-find.sbs",
       "verify-server.sbs"
     ],
-    "vault": [
-      "chainsvault.online",
-      "holigan-vault.cyou",
-      "kavault.xyz",
-      "vaultlens.wiki"
+    "ledger": [
+      "beast-ledger.online",
+      "ledger-live.help",
+      "ledgerfirmware.app",
+      "ledgerlive.icu"
     ],
-    "update": [
-      "firmware-updater.cloud",
-      "live-updates.online",
-      "policyupdate.dev"
+    "swap": [
+      "blazesswap.icu",
+      "pumpswappss.fun",
+      "sunswap.fun",
+      "swap.latino"
     ],
     "bitcoin": [
       "bitcoin-mastery.app",
       "bitcoin.latino",
       "bitcoinfuture.app"
     ],
-    "mint": [
-      "mintanchor.biz",
-      "minter.latino"
-    ],
-    "official": [
-      "cricfy-official.app",
-      "jojobet-official.ink"
-    ],
-    "bridge": [
-      "biitbridge.online",
-      "bitbridges.online"
-    ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
+    "update": [
+      "firmware-updater.cloud",
+      "live-updates.online",
+      "policyupdate.dev"
     ],
     "binance": [
       "binanceinfo.fun",
       "binanceinfo.site"
     ],
+    "token": [
+      "token.latino",
+      "tokensex.online"
+    ],
     "kraken": [
       "kraken-signin-session.icu",
       "kraken-verifizierung.online"
     ],
-    "claim": [
-      "claim-cgeb-ab.help"
+    "bridge": [
+      "biitbridge.online",
+      "bitbridges.online"
     ],
-    "coinbase": [
-      "coinbase-card.vip"
+    "official": [
+      "cricfy-official.app",
+      "jojobet-official.ink"
+    ],
+    "mint": [
+      "mintanchor.biz",
+      "minter.latino"
+    ],
+    "ethereum": [
+      "ethereum.latino"
+    ],
+    "farm": [
+      "moneyfarm.latino"
     ]
   }
 }
