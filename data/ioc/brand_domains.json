@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -76,18 +76,6 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
-    "vault": [
-      "chainsvault.online",
-      "holigan-vault.cyou",
-      "kavault.xyz",
-      "vaultlens.wiki"
-    ],
-    "verify": [
-      "insta-verify-now.cyou",
-      "portal-verify.app",
-      "verify-find.sbs",
-      "verify-server.sbs"
-    ],
     "ledger": [
       "beast-ledger.online",
       "ledger-live.help",
@@ -100,45 +88,57 @@
       "sunswap.fun",
       "swap.latino"
     ],
-    "bitcoin": [
-      "bitcoin-mastery.app",
-      "bitcoin.latino",
-      "bitcoinfuture.app"
+    "verify": [
+      "insta-verify-now.cyou",
+      "portal-verify.app",
+      "verify-find.sbs",
+      "verify-server.sbs"
+    ],
+    "vault": [
+      "chainsvault.online",
+      "holigan-vault.cyou",
+      "kavault.xyz",
+      "vaultlens.wiki"
     ],
     "update": [
       "firmware-updater.cloud",
       "live-updates.online",
       "policyupdate.dev"
     ],
-    "binance": [
-      "binanceinfo.fun",
-      "binanceinfo.site"
-    ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
+    "bitcoin": [
+      "bitcoin-mastery.app",
+      "bitcoin.latino",
+      "bitcoinfuture.app"
     ],
     "kraken": [
       "kraken-signin-session.icu",
       "kraken-verifizierung.online"
     ],
+    "mint": [
+      "mintanchor.biz",
+      "minter.latino"
+    ],
     "bridge": [
       "biitbridge.online",
       "bitbridges.online"
+    ],
+    "binance": [
+      "binanceinfo.fun",
+      "binanceinfo.site"
     ],
     "official": [
       "cricfy-official.app",
       "jojobet-official.ink"
     ],
-    "mint": [
-      "mintanchor.biz",
-      "minter.latino"
-    ],
-    "ethereum": [
-      "ethereum.latino"
+    "token": [
+      "token.latino",
+      "tokensex.online"
     ],
     "farm": [
       "moneyfarm.latino"
+    ],
+    "ethereum": [
+      "ethereum.latino"
     ]
   }
 }
