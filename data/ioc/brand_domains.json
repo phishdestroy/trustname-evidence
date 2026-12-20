@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -34,18 +34,6 @@
       "mineriacrypto.latino",
       "neocrypto.work"
     ],
-    "support": [
-      "0support-resetverif.help",
-      "bmosupportpage.help",
-      "ganduscamsupport.cyou",
-      "mail-support.tech",
-      "myverifsupportuidauth.online",
-      "scotiaaresetsupport1.help",
-      "secureonlinesupport.help",
-      "securesupport.help",
-      "support-pro.site",
-      "tdeasywebsupport.help"
-    ],
     "trust": [
       "get-trustcard.app",
       "premium-trust.app",
@@ -57,6 +45,18 @@
       "trustify.latino",
       "trustlottery.cfd",
       "trustprototype.tech"
+    ],
+    "support": [
+      "0support-resetverif.help",
+      "bmosupportpage.help",
+      "ganduscamsupport.cyou",
+      "mail-support.tech",
+      "myverifsupportuidauth.online",
+      "scotiaaresetsupport1.help",
+      "secureonlinesupport.help",
+      "securesupport.help",
+      "support-pro.site",
+      "tdeasywebsupport.help"
     ],
     "wallet": [
       "bifrostwalletapps.download",
@@ -76,12 +76,6 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
-    "ledger": [
-      "beast-ledger.online",
-      "ledger-live.help",
-      "ledgerfirmware.app",
-      "ledgerlive.icu"
-    ],
     "swap": [
       "blazesswap.icu",
       "pumpswappss.fun",
@@ -93,6 +87,12 @@
       "holigan-vault.cyou",
       "kavault.xyz",
       "vaultlens.wiki"
+    ],
+    "ledger": [
+      "beast-ledger.online",
+      "ledger-live.help",
+      "ledgerfirmware.app",
+      "ledgerlive.icu"
     ],
     "verify": [
       "insta-verify-now.cyou",
@@ -110,6 +110,14 @@
       "bitcoin.latino",
       "bitcoinfuture.app"
     ],
+    "binance": [
+      "binanceinfo.fun",
+      "binanceinfo.site"
+    ],
+    "kraken": [
+      "kraken-signin-session.icu",
+      "kraken-verifizierung.online"
+    ],
     "token": [
       "token.latino",
       "tokensex.online"
@@ -118,27 +126,19 @@
       "mintanchor.biz",
       "minter.latino"
     ],
-    "binance": [
-      "binanceinfo.fun",
-      "binanceinfo.site"
+    "bridge": [
+      "biitbridge.online",
+      "bitbridges.online"
     ],
     "official": [
       "cricfy-official.app",
       "jojobet-official.ink"
     ],
-    "bridge": [
-      "biitbridge.online",
-      "bitbridges.online"
-    ],
-    "kraken": [
-      "kraken-signin-session.icu",
-      "kraken-verifizierung.online"
-    ],
     "coinbase": [
       "coinbase-card.vip"
     ],
-    "bybit": [
-      "bybit.ing"
+    "farm": [
+      "moneyfarm.latino"
     ]
   }
 }
