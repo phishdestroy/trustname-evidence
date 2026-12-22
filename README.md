@@ -88,13 +88,13 @@ The notice also provides for transferring the registrar's domains to a qualified
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-21`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-22`
 
 <table align="center"><tr>
 <td align="center"><b>📦 Domains tracked</b><br/><strong>3,877</strong></td>
 <td align="center"><b>💰 Est. annual value</b><br/><strong>$16,907</strong></td>
 </tr><tr>
-<td align="center"><b>📡 Deployed</b><br/><strong>44.3%</strong></td>
+<td align="center"><b>📡 Deployed</b><br/><strong>44.1%</strong></td>
 <td align="center"><b>✅ IOC classified</b><br/><strong>4,276</strong> (3,293 HIGH)</td>
 </tr><tr>
 <td align="center"><b>⚡ Registered ≤7d</b><br/><strong>0.0%</strong></td>
@@ -122,14 +122,14 @@ The notice also provides for transferring the registrar's domains to a qualified
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████        669 (80.2%)
-BR  ░░░░░░░░░░░░░░░░░░         23 (2.8%)
+US  ██████████████████        666 (80.6%)
+BR  ░░░░░░░░░░░░░░░░░░         22 (2.7%)
 FR  ░░░░░░░░░░░░░░░░░░         21 (2.5%)
 CZ  ░░░░░░░░░░░░░░░░░░         21 (2.5%)
 NL  ░░░░░░░░░░░░░░░░░░         19 (2.3%)
-DE  ░░░░░░░░░░░░░░░░░░         17 (2.0%)
-MD  ░░░░░░░░░░░░░░░░░░          9 (1.1%)
-AE  ░░░░░░░░░░░░░░░░░░          8 (1.0%)
+DE  ░░░░░░░░░░░░░░░░░░         17 (2.1%)
+AE  ░░░░░░░░░░░░░░░░░░         10 (1.2%)
+MD  ░░░░░░░░░░░░░░░░░░          7 (0.8%)
 ```
 
 ### 📈 Registration Burst Days
@@ -144,7 +144,7 @@ AE  ░░░░░░░░░░░░░░░░░░          8 (1.0%)
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`secure (15)` &middot; `crypto (14)` &middot; `support (10)` &middot; `trust (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `verify (4)` &middot; `swap (4)` &middot; `vault (4)` &middot; `ledger (4)` &middot; `bitcoin (3)` &middot; `update (3)` &middot; `binance (2)` &middot; `token (2)` &middot; `mint (2)`
+`secure (15)` &middot; `crypto (14)` &middot; `support (10)` &middot; `trust (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `ledger (4)` &middot; `vault (4)` &middot; `verify (4)` &middot; `swap (4)` &middot; `bitcoin (3)` &middot; `update (3)` &middot; `mint (2)` &middot; `kraken (2)` &middot; `official (2)`
 
 ### 📥 Download Threat Intelligence
 

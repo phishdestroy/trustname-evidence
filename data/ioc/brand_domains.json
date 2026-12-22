@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -76,6 +76,18 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
+    "ledger": [
+      "beast-ledger.online",
+      "ledger-live.help",
+      "ledgerfirmware.app",
+      "ledgerlive.icu"
+    ],
+    "vault": [
+      "chainsvault.online",
+      "holigan-vault.cyou",
+      "kavault.xyz",
+      "vaultlens.wiki"
+    ],
     "verify": [
       "insta-verify-now.cyou",
       "portal-verify.app",
@@ -88,18 +100,6 @@
       "sunswap.fun",
       "swap.latino"
     ],
-    "vault": [
-      "chainsvault.online",
-      "holigan-vault.cyou",
-      "kavault.xyz",
-      "vaultlens.wiki"
-    ],
-    "ledger": [
-      "beast-ledger.online",
-      "ledger-live.help",
-      "ledgerfirmware.app",
-      "ledgerlive.icu"
-    ],
     "bitcoin": [
       "bitcoin-mastery.app",
       "bitcoin.latino",
@@ -110,21 +110,9 @@
       "live-updates.online",
       "policyupdate.dev"
     ],
-    "binance": [
-      "binanceinfo.fun",
-      "binanceinfo.site"
-    ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
-    ],
     "mint": [
       "mintanchor.biz",
       "minter.latino"
-    ],
-    "bridge": [
-      "biitbridge.online",
-      "bitbridges.online"
     ],
     "kraken": [
       "kraken-signin-session.icu",
@@ -134,11 +122,23 @@
       "cricfy-official.app",
       "jojobet-official.ink"
     ],
-    "claim": [
-      "claim-cgeb-ab.help"
+    "token": [
+      "token.latino",
+      "tokensex.online"
     ],
-    "defi": [
-      "defi.latino"
+    "bridge": [
+      "biitbridge.online",
+      "bitbridges.online"
+    ],
+    "binance": [
+      "binanceinfo.fun",
+      "binanceinfo.site"
+    ],
+    "ethereum": [
+      "ethereum.latino"
+    ],
+    "farm": [
+      "moneyfarm.latino"
     ]
   }
 }
