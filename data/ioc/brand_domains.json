@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -34,18 +34,6 @@
       "mineriacrypto.latino",
       "neocrypto.work"
     ],
-    "support": [
-      "0support-resetverif.help",
-      "bmosupportpage.help",
-      "ganduscamsupport.cyou",
-      "mail-support.tech",
-      "myverifsupportuidauth.online",
-      "scotiaaresetsupport1.help",
-      "secureonlinesupport.help",
-      "securesupport.help",
-      "support-pro.site",
-      "tdeasywebsupport.help"
-    ],
     "trust": [
       "get-trustcard.app",
       "premium-trust.app",
@@ -57,6 +45,18 @@
       "trustify.latino",
       "trustlottery.cfd",
       "trustprototype.tech"
+    ],
+    "support": [
+      "0support-resetverif.help",
+      "bmosupportpage.help",
+      "ganduscamsupport.cyou",
+      "mail-support.tech",
+      "myverifsupportuidauth.online",
+      "scotiaaresetsupport1.help",
+      "secureonlinesupport.help",
+      "securesupport.help",
+      "support-pro.site",
+      "tdeasywebsupport.help"
     ],
     "wallet": [
       "bifrostwalletapps.download",
@@ -76,6 +76,18 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
+    "swap": [
+      "blazesswap.icu",
+      "pumpswappss.fun",
+      "sunswap.fun",
+      "swap.latino"
+    ],
+    "verify": [
+      "insta-verify-now.cyou",
+      "portal-verify.app",
+      "verify-find.sbs",
+      "verify-server.sbs"
+    ],
     "ledger": [
       "beast-ledger.online",
       "ledger-live.help",
@@ -88,35 +100,15 @@
       "kavault.xyz",
       "vaultlens.wiki"
     ],
-    "verify": [
-      "insta-verify-now.cyou",
-      "portal-verify.app",
-      "verify-find.sbs",
-      "verify-server.sbs"
-    ],
-    "swap": [
-      "blazesswap.icu",
-      "pumpswappss.fun",
-      "sunswap.fun",
-      "swap.latino"
-    ],
-    "bitcoin": [
-      "bitcoin-mastery.app",
-      "bitcoin.latino",
-      "bitcoinfuture.app"
-    ],
     "update": [
       "firmware-updater.cloud",
       "live-updates.online",
       "policyupdate.dev"
     ],
-    "mint": [
-      "mintanchor.biz",
-      "minter.latino"
-    ],
-    "kraken": [
-      "kraken-signin-session.icu",
-      "kraken-verifizierung.online"
+    "bitcoin": [
+      "bitcoin-mastery.app",
+      "bitcoin.latino",
+      "bitcoinfuture.app"
     ],
     "official": [
       "cricfy-official.app",
@@ -126,19 +118,27 @@
       "token.latino",
       "tokensex.online"
     ],
-    "bridge": [
-      "biitbridge.online",
-      "bitbridges.online"
+    "mint": [
+      "mintanchor.biz",
+      "minter.latino"
     ],
     "binance": [
       "binanceinfo.fun",
       "binanceinfo.site"
     ],
-    "ethereum": [
-      "ethereum.latino"
+    "kraken": [
+      "kraken-signin-session.icu",
+      "kraken-verifizierung.online"
     ],
-    "farm": [
-      "moneyfarm.latino"
+    "bridge": [
+      "biitbridge.online",
+      "bitbridges.online"
+    ],
+    "coinbase": [
+      "coinbase-card.vip"
+    ],
+    "account": [
+      "com-account-wallet-12ff.fun"
     ]
   }
 }
