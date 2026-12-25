@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -82,6 +82,12 @@
       "kavault.xyz",
       "vaultlens.wiki"
     ],
+    "swap": [
+      "blazesswap.icu",
+      "pumpswappss.fun",
+      "sunswap.fun",
+      "swap.latino"
+    ],
     "verify": [
       "insta-verify-now.cyou",
       "portal-verify.app",
@@ -93,12 +99,6 @@
       "ledger-live.help",
       "ledgerfirmware.app",
       "ledgerlive.icu"
-    ],
-    "swap": [
-      "blazesswap.icu",
-      "pumpswappss.fun",
-      "sunswap.fun",
-      "swap.latino"
     ],
     "update": [
       "firmware-updater.cloud",
@@ -114,6 +114,18 @@
       "binanceinfo.fun",
       "binanceinfo.site"
     ],
+    "official": [
+      "cricfy-official.app",
+      "jojobet-official.ink"
+    ],
+    "bridge": [
+      "biitbridge.online",
+      "bitbridges.online"
+    ],
+    "mint": [
+      "mintanchor.biz",
+      "minter.latino"
+    ],
     "token": [
       "token.latino",
       "tokensex.online"
@@ -122,23 +134,11 @@
       "kraken-signin-session.icu",
       "kraken-verifizierung.online"
     ],
-    "official": [
-      "cricfy-official.app",
-      "jojobet-official.ink"
-    ],
-    "mint": [
-      "mintanchor.biz",
-      "minter.latino"
-    ],
-    "bridge": [
-      "biitbridge.online",
-      "bitbridges.online"
+    "solana": [
+      "instasolana.bond"
     ],
     "defi": [
       "defi.latino"
-    ],
-    "bybit": [
-      "bybit.ing"
     ]
   }
 }
