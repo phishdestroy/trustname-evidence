@@ -1369,6 +1369,12 @@
       "path": "data/new/2025/02/2025-02-13.txt"
     },
     {
+      "date": "2025-02-18",
+      "count": 1,
+      "revenue": 4.99,
+      "path": "data/new/2025/02/2025-02-18.txt"
+    },
+    {
       "date": "2025-02-20",
       "count": 1,
       "revenue": 8.99,
@@ -3350,8 +3356,8 @@
     },
     {
       "date": "2026-06-08",
-      "count": 220,
-      "revenue": 96.81,
+      "count": 221,
+      "revenue": 101.8,
       "path": "data/new/2026/06/2026-06-08.txt"
     },
     {
@@ -3752,8 +3758,8 @@
     },
     {
       "date": "2026-08-14",
-      "count": 129,
-      "revenue": 82.88,
+      "count": 130,
+      "revenue": 87.87,
       "path": "data/new/2026/08/2026-08-14.txt"
     },
     {
@@ -3794,8 +3800,8 @@
     },
     {
       "date": "2026-08-21",
-      "count": 200,
-      "revenue": 58.7,
+      "count": 202,
+      "revenue": 68.68,
       "path": "data/new/2026/08/2026-08-21.txt"
     },
     {
@@ -3812,8 +3818,8 @@
     },
     {
       "date": "2026-08-24",
-      "count": 183,
-      "revenue": 125.62,
+      "count": 184,
+      "revenue": 130.61,
       "path": "data/new/2026/08/2026-08-24.txt"
     },
     {
@@ -3836,8 +3842,8 @@
     },
     {
       "date": "2026-08-28",
-      "count": 143,
-      "revenue": 258.88,
+      "count": 144,
+      "revenue": 263.87,
       "path": "data/new/2026/08/2026-08-28.txt"
     },
     {
@@ -4004,8 +4010,8 @@
     },
     {
       "date": "2026-09-25",
-      "count": 18,
-      "revenue": 163.82,
+      "count": 19,
+      "revenue": 4.99,
       "path": "data/new/2026/09/2026-09-25.txt"
     },
     {
@@ -4069,9 +4075,9 @@
       "path": "data/new/2026/10/2026-10-05.txt"
     }
   ],
-  "total_new_all_time": 22345,
-  "total_domains": 3877,
-  "new_since_last_fetch": 0,
+  "total_new_all_time": 22353,
+  "total_domains": 3885,
+  "new_since_last_fetch": 8,
   "fetch_log": [
     {
       "date": "2026-11-01",
@@ -4152,54 +4158,59 @@
       "date": "2026-12-21",
       "count": 1,
       "path": "data/fetched/2026-12-21.txt"
+    },
+    {
+      "date": "2026-12-27",
+      "count": 8,
+      "path": "data/fetched/2026-12-27.txt"
     }
   ],
-  "total_revenue_estimate": 16906.99,
-  "avg_registration_days": 373,
+  "total_revenue_estimate": 16946.91,
+  "avg_registration_days": 374,
   "ip_countries": {
-    "US": 657,
+    "US": 658,
     "CZ": 21,
     "BR": 21,
     "FR": 17,
-    "DE": 16,
-    "NL": 14,
-    "AE": 6,
+    "DE": 15,
+    "NL": 10,
+    "AE": 5,
     "GB": 4,
-    "RO": 3,
-    "RU": 3
+    "RU": 3,
+    "FI": 2
   },
   "top_shared_ips": {
-    "188.114.96.3": 216,
-    "188.114.97.3": 196,
-    "64.176.195.8": 118,
-    "45.77.200.164": 112,
-    "45.77.102.235": 111,
-    "149.28.63.113": 109,
+    "188.114.96.3": 221,
+    "188.114.97.3": 193,
+    "45.77.102.235": 115,
+    "45.77.200.164": 114,
+    "149.28.63.113": 108,
+    "64.176.195.8": 107,
     "149.28.42.111": 102,
-    "45.77.110.111": 78,
-    "104.21.16.1": 22,
+    "45.77.110.111": 84,
+    "104.21.16.1": 21,
     "50.6.138.176": 21,
     "176.97.75.178": 20,
-    "104.21.32.1": 13,
+    "104.21.32.1": 14,
     "89.117.51.233": 12,
     "217.60.39.248": 5,
     "104.168.101.28": 3,
+    "185.111.111.158": 3,
     "216.150.16.1": 2,
-    "185.111.111.155": 2,
-    "81.91.176.121": 2,
-    "63.176.8.218": 2,
-    "185.153.231.141": 2
+    "216.150.16.193": 2,
+    "216.150.1.1": 2,
+    "63.176.8.218": 2
   },
-  "deployed_count": 1663,
-  "no_ip_count": 2214,
-  "deployment_rate": 42.9,
+  "deployed_count": 1654,
+  "no_ip_count": 2231,
+  "deployment_rate": 42.6,
   "reg_periods": {
     "lt_1yr": 0,
-    "eq_1yr": 3836,
-    "yr_2": 21,
-    "yr_3plus": 20
+    "eq_1yr": 3839,
+    "yr_2": 25,
+    "yr_3plus": 21
   },
-  "pct_gt_1yr": 1.1,
+  "pct_gt_1yr": 1.2,
   "pct_gt_2yr": 0.5,
   "tld_stats": {
     "icu": {
@@ -4274,13 +4285,13 @@
       "count": 38,
       "avg_days": 374
     },
-    "biz": {
-      "count": 29,
-      "avg_days": 402
-    },
     "win": {
       "count": 29,
       "avg_days": 365
+    },
+    "biz": {
+      "count": 29,
+      "avg_days": 402
     }
   },
   "revenue_by_tld": {
@@ -4392,52 +4403,57 @@
       "revenue": 189.62,
       "pct": 1.1
     },
-    "biz": {
-      "count": 29,
-      "price": 9.99,
-      "revenue": 289.71,
-      "pct": 1.7
-    },
     "win": {
       "count": 29,
       "price": 4.99,
       "revenue": 144.71,
       "pct": 0.9
+    },
+    "biz": {
+      "count": 29,
+      "price": 9.99,
+      "revenue": 289.71,
+      "pct": 1.7
     }
   },
   "catch_age_buckets": {
     "same_day": 0,
     "within_week": 0,
     "within_month": 0,
-    "older": 3877
+    "older": 3885
   },
-  "avg_catch_age_days": 189,
+  "avg_catch_age_days": 190,
   "fresh_pct": 0.0,
   "burst_days": [
     {
       "date": "2026-06-12",
       "count": 510,
-      "x_avg": 30.1
+      "x_avg": 30.3
     },
     {
       "date": "2026-07-13",
       "count": 158,
-      "x_avg": 9.3
+      "x_avg": 9.4
     },
     {
       "date": "2026-06-15",
       "count": 112,
-      "x_avg": 6.6
+      "x_avg": 6.7
     },
     {
       "date": "2026-06-19",
       "count": 97,
-      "x_avg": 5.7
+      "x_avg": 5.8
     },
     {
       "date": "2026-06-05",
       "count": 75,
-      "x_avg": 4.4
+      "x_avg": 4.5
+    },
+    {
+      "date": "2026-08-28",
+      "count": 63,
+      "x_avg": 3.7
     },
     {
       "date": "2026-08-26",
@@ -4445,14 +4461,9 @@
       "x_avg": 3.7
     },
     {
-      "date": "2026-08-28",
-      "count": 62,
-      "x_avg": 3.7
-    },
-    {
       "date": "2026-06-21",
       "count": 60,
-      "x_avg": 3.5
+      "x_avg": 3.6
     },
     {
       "date": "2026-07-28",
@@ -4472,6 +4483,7 @@
     "id@mostbet.com": 3,
     "hello@aybatbet.com": 2,
     "fix@aybatbet.com": 2,
+    "team@metagrain.ai": 1,
     "st.logic@mail.ru": 1,
     "kontakt@hry-aplikace.app": 1,
     "kontakt@hry-aplikacie.app": 1,
@@ -4484,16 +4496,15 @@
     "contact@swislife.online": 1,
     "support@swiftpaylite.online": 1,
     "support@casinoohneverifizierungboost.site": 1,
-    "support@onlinecasinoohneverifiziert.site": 1,
-    "support@biitbridge.online": 1
+    "support@onlinecasinoohneverifiziert.site": 1
   },
   "top_registrant_phones": {
+    "+00000000001": 1,
     "+7-999-999-99-99": 1,
     "0800-131-000": 1,
     "0800-100-101": 1,
     "+17042913600": 1,
     "+74951370123": 1,
-    "+90-212-555-0123": 1,
     "+44-7737141687": 1,
     "+1-330-934-4051": 1,
     "+6283821662830": 1,
@@ -4509,23 +4520,23 @@
     "login": 6,
     "swap": 4,
     "ledger": 4,
-    "vault": 4,
     "verify": 4,
+    "vault": 4,
     "bitcoin": 3,
     "update": 3,
     "binance": 2,
+    "token": 2,
+    "mint": 2,
     "kraken": 2,
     "bridge": 2,
-    "mint": 2,
-    "token": 2,
     "official": 2,
-    "account": 1,
-    "bybit": 1
+    "claim": 2,
+    "ethereum": 1
   },
   "unranked_pct": 99.9,
-  "ranked_count": 5,
-  "correlation_count": 233,
+  "ranked_count": 4,
+  "correlation_count": 234,
   "correlation_pct": 6.0,
-  "last_updated": "2026-12-26",
-  "latest_reg": "2026-09-16"
+  "last_updated": "2026-12-27",
+  "latest_reg": "2026-09-25"
 }

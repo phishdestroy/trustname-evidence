@@ -78,5 +78,10 @@
     "date": "2026-12-21",
     "count": 1,
     "path": "data/fetched/2026-12-21.txt"
+  },
+  {
+    "date": "2026-12-27",
+    "count": 8,
+    "path": "data/fetched/2026-12-27.txt"
   }
 ]
