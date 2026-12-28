@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27",
+  "generated": "2026-12-28",
   "keywords": {
     "secure": [
       "3sw-secure.tech",
@@ -76,12 +76,6 @@
       "marsbahis-loginadres2026.cyou",
       "perabetlogin.icu"
     ],
-    "swap": [
-      "blazesswap.icu",
-      "pumpswappss.fun",
-      "sunswap.fun",
-      "swap.latino"
-    ],
     "ledger": [
       "beast-ledger.online",
       "ledger-live.help",
@@ -100,35 +94,29 @@
       "kavault.xyz",
       "vaultlens.wiki"
     ],
-    "bitcoin": [
-      "bitcoin-mastery.app",
-      "bitcoin.latino",
-      "bitcoinfuture.app"
+    "swap": [
+      "blazesswap.icu",
+      "pumpswappss.fun",
+      "sunswap.fun",
+      "swap.latino"
     ],
     "update": [
       "firmware-updater.cloud",
       "live-updates.online",
       "policyupdate.dev"
     ],
-    "binance": [
-      "binanceinfo.fun",
-      "binanceinfo.site"
-    ],
-    "token": [
-      "token.latino",
-      "tokensex.online"
-    ],
-    "mint": [
-      "mintanchor.biz",
-      "minter.latino"
+    "bitcoin": [
+      "bitcoin-mastery.app",
+      "bitcoin.latino",
+      "bitcoinfuture.app"
     ],
     "kraken": [
       "kraken-signin-session.icu",
       "kraken-verifizierung.online"
     ],
-    "bridge": [
-      "biitbridge.online",
-      "bitbridges.online"
+    "token": [
+      "token.latino",
+      "tokensex.online"
     ],
     "official": [
       "cricfy-official.app",
@@ -138,8 +126,20 @@
       "claim-cgeb-ab.help",
       "claimlabs.ai"
     ],
-    "ethereum": [
-      "ethereum.latino"
+    "binance": [
+      "binanceinfo.fun",
+      "binanceinfo.site"
+    ],
+    "mint": [
+      "mintanchor.biz",
+      "minter.latino"
+    ],
+    "bridge": [
+      "biitbridge.online",
+      "bitbridges.online"
+    ],
+    "account": [
+      "com-account-wallet-12ff.fun"
     ]
   }
 }
