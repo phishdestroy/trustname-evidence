@@ -88,11 +88,11 @@ The notice also provides for transferring the registrar's domains to a qualified
 <p align="center"><img src="assets/readme-polish/divider.svg" width="100%" alt="" /></p>
 <!-- LIVE_STATS:START -->
 
-> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-28`
+> 🔴 **LIVE INVESTIGATION FEED** &middot; Auto-updated &middot; Last fetch `2026-12-29`
 
 <table align="center"><tr>
-<td align="center"><b>📦 Domains tracked</b><br/><strong>3,886</strong></td>
-<td align="center"><b>💰 Est. annual value</b><br/><strong>$16,952</strong></td>
+<td align="center"><b>📦 Domains tracked</b><br/><strong>3,889</strong></td>
+<td align="center"><b>💰 Est. annual value</b><br/><strong>$16,967</strong></td>
 </tr><tr>
 <td align="center"><b>📡 Deployed</b><br/><strong>42.5%</strong></td>
 <td align="center"><b>✅ IOC classified</b><br/><strong>4,276</strong> (3,293 HIGH)</td>
@@ -122,13 +122,13 @@ The notice also provides for transferring the registrar's domains to a qualified
 ### 🌍 Top Hosting Countries
 
 ```
-US  ██████████████████        658 (85.8%)
+US  ██████████████████        660 (86.0%)
 CZ  ░░░░░░░░░░░░░░░░░░         21 (2.7%)
 BR  ░░░░░░░░░░░░░░░░░░         21 (2.7%)
-FR  ░░░░░░░░░░░░░░░░░░         17 (2.2%)
+FR  ░░░░░░░░░░░░░░░░░░         16 (2.1%)
 DE  ░░░░░░░░░░░░░░░░░░         15 (2.0%)
 NL  ░░░░░░░░░░░░░░░░░░         10 (1.3%)
-AE  ░░░░░░░░░░░░░░░░░░          5 (0.7%)
+AE  ░░░░░░░░░░░░░░░░░░          4 (0.5%)
 GB  ░░░░░░░░░░░░░░░░░░          3 (0.4%)
 ```
 
@@ -136,15 +136,15 @@ GB  ░░░░░░░░░░░░░░░░░░          3 (0.4%)
 
 | Date | Domains | × Average |
 |:--|--:|--:|
-| `2026-06-12` | 510 | **30.3×** 🚨 |
-| `2026-07-13` | 158 | **9.4×** 🚨 |
+| `2026-06-12` | 510 | **30.6×** 🚨 |
+| `2026-07-13` | 158 | **9.5×** 🚨 |
 | `2026-06-15` | 112 | **6.7×** 🚨 |
 | `2026-06-19` | 97 | **5.8×** 🚨 |
 | `2026-06-05` | 75 | **4.5×** 🔥 |
 
 ### 🎯 Top Targeted Brands & Keywords
 
-`secure (15)` &middot; `crypto (14)` &middot; `support (10)` &middot; `trust (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `ledger (4)` &middot; `verify (4)` &middot; `vault (4)` &middot; `swap (4)` &middot; `update (3)` &middot; `bitcoin (3)` &middot; `kraken (2)` &middot; `token (2)` &middot; `official (2)`
+`secure (15)` &middot; `crypto (14)` &middot; `trust (10)` &middot; `support (10)` &middot; `wallet (8)` &middot; `login (6)` &middot; `vault (4)` &middot; `ledger (4)` &middot; `swap (4)` &middot; `verify (4)` &middot; `bitcoin (3)` &middot; `update (3)` &middot; `bridge (2)` &middot; `official (2)` &middot; `token (2)`
 
 ### 📥 Download Threat Intelligence
 

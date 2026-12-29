@@ -42,6 +42,7 @@ mercadolibre-security-package.com
 metric-spend.com
 nauhox.com
 neafux.com
+nmazy.ai
 nmazy.com
 nmazy.net
 peagax.com

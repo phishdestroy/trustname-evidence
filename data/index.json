@@ -3038,8 +3038,8 @@
     },
     {
       "date": "2026-04-16",
-      "count": 77,
-      "revenue": 40.85,
+      "count": 78,
+      "revenue": 45.84,
       "path": "data/new/2026/04/2026-04-16.txt"
     },
     {
@@ -3968,8 +3968,8 @@
     },
     {
       "date": "2026-09-18",
-      "count": 25,
-      "revenue": 223.75,
+      "count": 26,
+      "revenue": 4.99,
       "path": "data/new/2026/09/2026-09-18.txt"
     },
     {
@@ -4046,8 +4046,8 @@
     },
     {
       "date": "2026-10-01",
-      "count": 18,
-      "revenue": 162.82,
+      "count": 19,
+      "revenue": 4.99,
       "path": "data/new/2026/10/2026-10-01.txt"
     },
     {
@@ -4075,9 +4075,9 @@
       "path": "data/new/2026/10/2026-10-05.txt"
     }
   ],
-  "total_new_all_time": 22354,
-  "total_domains": 3886,
-  "new_since_last_fetch": 1,
+  "total_new_all_time": 22357,
+  "total_domains": 3889,
+  "new_since_last_fetch": 3,
   "fetch_log": [
     {
       "date": "2026-11-01",
@@ -4168,55 +4168,60 @@
       "date": "2026-12-28",
       "count": 1,
       "path": "data/fetched/2026-12-28.txt"
+    },
+    {
+      "date": "2026-12-29",
+      "count": 3,
+      "path": "data/fetched/2026-12-29.txt"
     }
   ],
-  "total_revenue_estimate": 16951.9,
+  "total_revenue_estimate": 16966.87,
   "avg_registration_days": 374,
   "ip_countries": {
-    "US": 658,
+    "US": 660,
     "CZ": 21,
     "BR": 21,
-    "FR": 17,
+    "FR": 16,
     "DE": 15,
     "NL": 10,
-    "AE": 5,
+    "AE": 4,
     "GB": 3,
     "RU": 3,
     "FI": 2
   },
   "top_shared_ips": {
-    "188.114.96.3": 217,
-    "188.114.97.3": 197,
-    "45.77.200.164": 116,
-    "45.77.102.235": 110,
-    "149.28.42.111": 110,
-    "64.176.195.8": 107,
-    "149.28.63.113": 106,
-    "45.77.110.111": 81,
+    "188.114.96.3": 218,
+    "188.114.97.3": 196,
+    "45.77.102.235": 111,
+    "149.28.42.111": 111,
+    "149.28.63.113": 110,
+    "45.77.200.164": 109,
+    "64.176.195.8": 106,
+    "45.77.110.111": 83,
     "50.6.138.176": 21,
     "176.97.75.178": 20,
-    "104.21.16.1": 19,
-    "104.21.32.1": 16,
+    "104.21.16.1": 18,
+    "104.21.32.1": 17,
     "89.117.51.233": 12,
-    "217.60.39.248": 5,
+    "217.60.39.248": 4,
     "104.168.101.28": 3,
     "64.29.17.1": 3,
     "185.111.111.158": 3,
     "216.150.16.1": 2,
     "216.150.1.193": 2,
-    "216.150.1.1": 2
+    "216.150.16.65": 2
   },
-  "deployed_count": 1650,
-  "no_ip_count": 2236,
+  "deployed_count": 1651,
+  "no_ip_count": 2238,
   "deployment_rate": 42.5,
   "reg_periods": {
     "lt_1yr": 0,
-    "eq_1yr": 3839,
+    "eq_1yr": 3841,
     "yr_2": 26,
-    "yr_3plus": 21
+    "yr_3plus": 22
   },
   "pct_gt_1yr": 1.2,
-  "pct_gt_2yr": 0.5,
+  "pct_gt_2yr": 0.6,
   "tld_stats": {
     "icu": {
       "count": 954,
@@ -4425,20 +4430,20 @@
     "same_day": 0,
     "within_week": 0,
     "within_month": 0,
-    "older": 3886
+    "older": 3889
   },
-  "avg_catch_age_days": 191,
+  "avg_catch_age_days": 192,
   "fresh_pct": 0.0,
   "burst_days": [
     {
       "date": "2026-06-12",
       "count": 510,
-      "x_avg": 30.3
+      "x_avg": 30.6
     },
     {
       "date": "2026-07-13",
       "count": 158,
-      "x_avg": 9.4
+      "x_avg": 9.5
     },
     {
       "date": "2026-06-15",
@@ -4458,7 +4463,7 @@
     {
       "date": "2026-08-28",
       "count": 63,
-      "x_avg": 3.7
+      "x_avg": 3.8
     },
     {
       "date": "2026-08-26",
@@ -4478,7 +4483,7 @@
     {
       "date": "2026-07-22",
       "count": 58,
-      "x_avg": 3.4
+      "x_avg": 3.5
     }
   ],
   "top_registrant_emails": {
@@ -4495,13 +4500,13 @@
     "kontakt@igri-prilozheniya.app": 1,
     "hei@pelit-sovellus.app": 1,
     "hej@spil-apps.app": 1,
+    "chinanoobwatch@rpkchina.net": 1,
     "help@etavisaonline.online": 1,
     "support@leadonline.online": 1,
     "contact@swislife.online": 1,
     "support@swiftpaylite.online": 1,
     "support@casinoohneverifizierungboost.site": 1,
-    "support@onlinecasinoohneverifiziert.site": 1,
-    "support@biitbridge.online": 1
+    "support@onlinecasinoohneverifiziert.site": 1
   },
   "top_registrant_phones": {
     "+00000000001": 1,
@@ -4519,29 +4524,29 @@
   "brand_heatmap": {
     "secure": 15,
     "crypto": 14,
-    "support": 10,
     "trust": 10,
+    "support": 10,
     "wallet": 8,
     "login": 6,
-    "ledger": 4,
-    "verify": 4,
     "vault": 4,
+    "ledger": 4,
     "swap": 4,
-    "update": 3,
+    "verify": 4,
     "bitcoin": 3,
-    "kraken": 2,
-    "token": 2,
+    "update": 3,
+    "bridge": 2,
     "official": 2,
+    "token": 2,
+    "mint": 2,
     "claim": 2,
     "binance": 2,
-    "mint": 2,
-    "bridge": 2,
-    "account": 1
+    "kraken": 2,
+    "ethereum": 1
   },
   "unranked_pct": 99.9,
-  "ranked_count": 4,
+  "ranked_count": 5,
   "correlation_count": 234,
   "correlation_pct": 6.0,
-  "last_updated": "2026-12-28",
-  "latest_reg": "2026-09-25"
+  "last_updated": "2026-12-29",
+  "latest_reg": "2026-10-01"
 }
