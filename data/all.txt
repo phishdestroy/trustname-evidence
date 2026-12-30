@@ -1226,7 +1226,6 @@ get-entry.to
 get-file2.icu
 get-trustcard.app
 getdelta.sbs
-gfitpeps.to
 ggpoker.latino
 ghostqrpanel.bond
 gift-everyone.cfd
