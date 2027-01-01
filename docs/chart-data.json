@@ -2769,7 +2769,7 @@
     {
       "date": "2026-03-02",
       "count": 21,
-      "revenue": 5.98,
+      "revenue": 0.99,
       "path": "data/new/2026/03/2026-03-02.txt"
     },
     {
@@ -3362,8 +3362,8 @@
     },
     {
       "date": "2026-06-09",
-      "count": 149,
-      "revenue": 42.9,
+      "count": 150,
+      "revenue": 47.89,
       "path": "data/new/2026/06/2026-06-09.txt"
     },
     {
@@ -3638,8 +3638,8 @@
     },
     {
       "date": "2026-07-25",
-      "count": 114,
-      "revenue": 84.85,
+      "count": 115,
+      "revenue": 89.84,
       "path": "data/new/2026/07/2026-07-25.txt"
     },
     {
@@ -3674,8 +3674,8 @@
     },
     {
       "date": "2026-07-31",
-      "count": 151,
-      "revenue": 102.73,
+      "count": 152,
+      "revenue": 107.72,
       "path": "data/new/2026/07/2026-07-31.txt"
     },
     {
@@ -3789,7 +3789,7 @@
     {
       "date": "2026-08-19",
       "count": 147,
-      "revenue": 29.9,
+      "revenue": 28.91,
       "path": "data/new/2026/08/2026-08-19.txt"
     },
     {
@@ -4075,9 +4075,9 @@
       "path": "data/new/2026/10/2026-10-05.txt"
     }
   ],
-  "total_new_all_time": 22359,
-  "total_domains": 3887,
-  "new_since_last_fetch": 2,
+  "total_new_all_time": 22362,
+  "total_domains": 3888,
+  "new_since_last_fetch": 3,
   "fetch_log": [
     {
       "date": "2026-11-01",
@@ -4178,50 +4178,55 @@
       "date": "2026-12-31",
       "count": 2,
       "path": "data/fetched/2026-12-31.txt"
+    },
+    {
+      "date": "2027-01-01",
+      "count": 3,
+      "path": "data/fetched/2027-01-01.txt"
     }
   ],
-  "total_revenue_estimate": 16951.88,
+  "total_revenue_estimate": 16960.87,
   "avg_registration_days": 374,
   "ip_countries": {
-    "US": 666,
+    "US": 669,
+    "NL": 44,
     "BR": 21,
-    "DE": 14,
-    "FR": 13,
-    "CZ": 13,
-    "NL": 8,
-    "AE": 8,
+    "DE": 12,
+    "AE": 11,
+    "FR": 10,
+    "CZ": 9,
     "GB": 3,
     "RU": 3,
-    "HR": 2
+    "MD": 3
   },
   "top_shared_ips": {
-    "188.114.96.3": 216,
+    "188.114.96.3": 220,
     "188.114.97.3": 198,
-    "149.28.42.111": 118,
-    "45.77.200.164": 109,
-    "45.77.102.235": 109,
-    "149.28.63.113": 108,
-    "64.176.195.8": 106,
-    "45.77.110.111": 80,
-    "104.21.32.1": 21,
+    "149.28.42.111": 121,
+    "45.77.102.235": 111,
+    "64.176.195.8": 109,
+    "45.77.200.164": 107,
+    "149.28.63.113": 104,
+    "45.77.110.111": 78,
     "50.6.138.176": 21,
+    "104.21.32.1": 20,
     "176.97.75.178": 20,
-    "104.21.16.1": 14,
+    "104.21.16.1": 15,
     "89.117.51.233": 12,
+    "91.92.47.113": 12,
+    "91.92.40.99": 6,
+    "130.12.180.242": 5,
+    "130.12.180.239": 4,
     "104.168.101.28": 3,
     "64.29.17.1": 3,
-    "185.111.111.158": 3,
-    "216.150.16.1": 2,
-    "216.150.1.193": 2,
-    "185.111.111.155": 2,
-    "63.176.8.218": 2
+    "130.12.180.243": 3
   },
-  "deployed_count": 1647,
-  "no_ip_count": 2240,
-  "deployment_rate": 42.4,
+  "deployed_count": 1692,
+  "no_ip_count": 2196,
+  "deployment_rate": 43.5,
   "reg_periods": {
     "lt_1yr": 0,
-    "eq_1yr": 3839,
+    "eq_1yr": 3840,
     "yr_2": 26,
     "yr_3plus": 22
   },
@@ -4229,7 +4234,7 @@
   "pct_gt_2yr": 0.6,
   "tld_stats": {
     "icu": {
-      "count": 954,
+      "count": 953,
       "avg_days": 365
     },
     "latino": {
@@ -4311,9 +4316,9 @@
   },
   "revenue_by_tld": {
     "icu": {
-      "count": 954,
+      "count": 953,
       "price": 0.99,
-      "revenue": 944.46,
+      "revenue": 943.47,
       "pct": 5.6
     },
     "latino": {
@@ -4435,9 +4440,9 @@
     "same_day": 0,
     "within_week": 0,
     "within_month": 0,
-    "older": 3887
+    "older": 3888
   },
-  "avg_catch_age_days": 193,
+  "avg_catch_age_days": 194,
   "fresh_pct": 0.0,
   "burst_days": [
     {
@@ -4496,6 +4501,7 @@
     "support@mostbet.com": 3,
     "techsupport@mostbet.com": 3,
     "id@mostbet.com": 3,
+    "team@gatr.co": 2,
     "hello@aybatbet.com": 2,
     "fix@aybatbet.com": 2,
     "team@metagrain.ai": 1,
@@ -4510,8 +4516,7 @@
     "webmaster@candayi.online": 1,
     "support@leadonline.online": 1,
     "contact@swislife.online": 1,
-    "support@swiftpaylite.online": 1,
-    "support@casinoohneverifizierungboost.site": 1
+    "support@swiftpaylite.online": 1
   },
   "top_registrant_phones": {
     "+00000000001": 1,
@@ -4533,25 +4538,25 @@
     "trust": 10,
     "wallet": 8,
     "login": 6,
-    "ledger": 4,
     "verify": 4,
     "vault": 4,
-    "swap": 4,
-    "bitcoin": 3,
+    "ledger": 4,
     "update": 3,
-    "binance": 2,
-    "bridge": 2,
+    "bitcoin": 3,
+    "swap": 3,
     "official": 2,
-    "claim": 2,
-    "kraken": 2,
-    "token": 2,
+    "bridge": 2,
     "mint": 2,
-    "coinbase": 1
+    "claim": 2,
+    "token": 2,
+    "binance": 2,
+    "kraken": 2,
+    "defi": 1
   },
   "unranked_pct": 99.9,
   "ranked_count": 4,
   "correlation_count": 233,
   "correlation_pct": 6.0,
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "latest_reg": "2026-10-01"
 }
